@@ -149,6 +149,14 @@
   .hero p.lead{color:var(--muted);font-size:18px;margin:24px 0 34px;max-width:520px;}
   .hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
   .hero .cta-row .link{color:#fff;font-weight:600;font-size:15px;border-bottom:2px solid var(--orange);padding-bottom:3px;}
+  .hero .cta-sub{margin-top:16px;}
+  .btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.45);box-shadow:none;color:#fff;}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:var(--orange-2);box-shadow:none;}
+  .hero .hero-note{
+    margin-top:22px;color:var(--muted);font-size:14px;
+    display:flex;align-items:center;gap:9px;
+  }
+  .hero .hero-note svg{color:var(--orange-2);font-size:18px;flex-shrink:0;}
   /* globe visual */
   .globe-wrap{position:relative;display:flex;align-items:center;justify-content:center;}
   .globe{
@@ -457,14 +465,18 @@
         <span class="line2">SOURCING SERVICES</span>
       </h1>
       <p class="lead">
-        Having trouble finding the right product in China? We source, inspect and ship
+        Having trouble finding the right product or supplier in China? We source, inspect and ship
         any product for your business — from finding suppliers to door-to-door delivery.
         You sell, we handle the rest.
       </p>
       <div class="cta-row">
-        <a class="btn" href="#quote">Get A Free Quote Now →</a>
-        <a class="link" href="#services">Explore Our Services</a>
+        <a class="btn" href="#quote">Find new suppliers</a>
+        <a class="btn" href="#contact">Manage my suppliers</a>
       </div>
+      <div class="cta-sub">
+        <a class="btn ghost" href="#services">Explore Our Services →</a>
+      </div>
+      <p class="hero-note">No experience needed, our expert agents will handle it all for you.</p>
     </div>
     <div class="globe-wrap">
       <div class="float-badge">FAST<br>SOURCING<br>QUOTE</div>
