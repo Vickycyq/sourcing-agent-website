@@ -79,9 +79,36 @@
   .logo{display:flex;align-items:center;}
   .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
   footer .logo img{height:80px;}
-  nav ul{display:flex;gap:30px;list-style:none;align-items:center;}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
   nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
   nav a:hover{color:var(--orange-2);}
+  /* dropdown */
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{
+    width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+    transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;
+  }
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{
+    position:absolute;top:calc(100% + 12px);left:0;min-width:250px;
+    list-style:none;padding:10px;margin:0;
+    background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;
+    box-shadow:0 18px 44px rgba(0,0,0,.55);
+    opacity:0;visibility:hidden;transform:translateY(-8px);
+    transition:opacity .2s,transform .2s,visibility .2s;
+    z-index:200;
+  }
+  nav .has-drop:hover > .dropdown,
+  nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,
+  nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{
+    display:block;padding:10px 14px;border-radius:8px;
+    font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;
+  }
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
     background:linear-gradient(135deg,var(--orange-2),var(--orange));
@@ -344,14 +371,26 @@
 
   /* ===== RESPONSIVE ===== */
   @media(max-width:1024px){
+    nav > ul{gap:17px;}
+    nav a{font-size:14px;}
+    .nav .btn{padding:9px 16px;font-size:13px;}
     .cards3,.benefits .cards6{grid-template-columns:repeat(2,1fr);}
     .prod-grid,.svc-grid{grid-template-columns:repeat(3,1fr);}
     .hero h1{font-size:44px;}
     .globe{width:340px;height:340px;}
   }
   @media(max-width:768px){
-    nav ul{display:none;}
+    nav > ul{display:none;}
     .hamburger{display:block;}
+    /* 移动端下拉菜单直接平铺展开，无需 hover */
+    nav .has-drop::after{display:none;}
+    nav .dropdown{
+      position:static;min-width:0;opacity:1;visibility:visible;transform:none;
+      background:transparent;border:none;box-shadow:none;
+      padding:4px 0 6px 14px;margin:0;
+    }
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
     .hero .grid,.quote .wrap{grid-template-columns:1fr;}
     .globe-wrap{order:-1;}
     .globe{width:280px;height:280px;}
@@ -375,11 +414,29 @@
     </a>
     <nav>
       <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#benefits">Why Us</a></li>
+        <li><a href="#top">Home</a></li>
+        <li class="has-drop">
+          <a href="#services">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="#services">Sourcing and Procurement</a></li>
+            <li><a href="#full-services">Dropshipping</a></li>
+            <li><a href="#full-services">Quality Inspection</a></li>
+            <li><a href="#full-services">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="#full-services">Solutions <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="#services">Private label</a></li>
+            <li><a href="#services">Product Development</a></li>
+            <li><a href="#full-services">Shipping solution</a></li>
+            <li><a href="#full-services">Amazon FBA</a></li>
+            <li><a href="#benefits">Quality control</a></li>
+          </ul>
+        </li>
         <li><a href="#products">Products</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#benefits">About</a></li>
+        <li><a href="#process">Resources</a></li>
         <li><a href="#quote" class="btn">Get A Free Quote</a></li>
       </ul>
     </nav>
@@ -388,7 +445,7 @@
 </header>
 
 <!-- ================= HERO ================= -->
-<section class="hero" style="padding-top:60px;">
+<section class="hero" id="top" style="padding-top:60px;">
   <div class="container grid">
     <div>
       <span class="tag">
