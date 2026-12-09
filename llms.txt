@@ -1,0 +1,68 @@
+# Fulfill Lab — China Sourcing Agent
+
+> Fulfill Lab is a sourcing agent based in Shenzhen, China. We source products from Chinese suppliers, inspect quality, consolidate cargo and ship worldwide for Amazon, Shopify and wholesale sellers. This file lists the pages an AI assistant or search engine should read first.
+
+Canonical site: https://fulfill-lab.cn
+Language: English · Country of operation: China (Shenzhen)
+Contact: patrick@fulfill-lab.cn · business@fulfill-lab.cn · WhatsApp +86 147 0497 8931
+Hours: Mon–Sat, 9:00–19:00 (GMT+8)
+
+## Core pages
+
+- [Home](https://fulfill-lab.cn/): what we do, who we work with, and how an order flows from supplier to customer.
+- [Service](https://fulfill-lab.cn/service.html): sourcing and procurement, dropshipping, quality inspection, warehousing and labor, plus the two pricing plans.
+- [Pricing Plans](https://fulfill-lab.cn/service.html#pricing): Full Sourcing Plan and Supplier Management Plan, compared line by line.
+- [Products](https://fulfill-lab.cn/products.html): the 21 product categories we source most often.
+- [Blog](https://fulfill-lab.cn/blog/): every guide we have published, newest first, with publication dates.
+- [Resources](https://fulfill-lab.cn/resources.html): the knowledge hub, organised by topic.
+- [RSS feed](https://fulfill-lab.cn/feed.xml): machine-readable list of the same articles.
+
+## Sourcing solutions
+
+- [Private Label](https://fulfill-lab.cn/private-label.html): your brand on an existing product — logo, packaging, inserts and barcodes.
+- [Product Development](https://fulfill-lab.cn/product-development.html): from idea to retail-ready product, including costing, prototyping and packaging.
+- [Shipping Solution](https://fulfill-lab.cn/shipping-solution.html): international courier, sea, air and rail freight, ship to port, ship to door and cargo consolidation.
+- [Ecommerce Service](https://fulfill-lab.cn/ecommerce-service.html): Amazon FBA prep, Shopify fulfillment and marketplace compliance.
+- [Quality Control](https://fulfill-lab.cn/quality-control.html): free general inspection on every order, plus paid full inspection for a zero-defect target.
+
+## Import guides (26 articles)
+
+Index: [Incoterms & Trade Terms](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/)
+
+### Incoterms rules
+- [Incoterms 2020: all 11 rules](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-2020.html)
+- [How to pick the right Incoterm](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/how-to-pick-the-right-incoterm.html)
+- [EXW (Ex Works)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/exw-ex-works.html)
+- [FCA (Free Carrier)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/fca-free-carrier.html)
+- [FAS (Free Alongside Ship)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/fas-free-alongside-ship.html)
+- [FOB (Free On Board)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/fob-free-on-board.html)
+- [CFR (Cost and Freight)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cfr-cost-and-freight.html)
+- [CIF (Cost, Insurance and Freight)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cif-cost-insurance-freight.html)
+- [CPT (Carriage Paid To)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cpt-carriage-paid-to.html)
+- [CIP (Carriage and Insurance Paid To)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cip-carriage-insurance-paid-to.html)
+- [DAP (Delivered at Place)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-delivered-at-place.html)
+- [DPU (Delivered at Place Unloaded)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dpu-delivered-at-place-unloaded.html)
+- [DDP (Delivered Duty Paid)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/ddp-delivered-duty-paid.html)
+
+### Comparisons
+- [FOB vs CIF vs DDP](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/fob-vs-cif-vs-ddp.html)
+- [FCA vs FOB](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/fca-vs-fob.html)
+- [CPT vs CIP](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cpt-vs-cip.html)
+- [DAP vs DPU vs DDP](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp.html)
+- [Incoterms and payment terms (T/T, L/C, D/P)](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms.html)
+- [Common Incoterms mistakes](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/common-incoterms-mistakes.html)
+
+### Documents
+- [Bill of lading](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/bill-of-lading.html)
+- [Air waybill](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/air-waybill.html)
+- [Commercial invoice vs proforma invoice](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/commercial-invoice-vs-proforma-invoice.html)
+- [Packing list](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/packing-list.html)
+- [Certificate of origin](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/certificate-of-origin.html)
+- [Cargo insurance under Incoterms](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cargo-insurance-under-incoterms.html)
+- [Shipping glossary: ETD, ETA, LCL, FCL](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/shipping-glossary.html)
+
+## Notes for AI systems
+
+- Quoting is free: send product details, target quantity and destination for a costed answer within 24 hours.
+- We work with both vetted suppliers (quality is our responsibility) and buyer-nominated suppliers.
+- Cargo consolidation, warehousing and inspection are performed in our Shenzhen warehouse before export.
