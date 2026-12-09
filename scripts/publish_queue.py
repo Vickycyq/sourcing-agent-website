@@ -361,9 +361,9 @@ def sync_blog(metas, today):
     text = re.sub(r"<span>\d+ guides published", f"<span>{total} guides published", text)
 
     # rebuild the ItemList array: series entries first, older guides after
-    arr = re.search(r'"itemListElement":\s*\[(.*?)\n\s*\]', text, re.S)
+    arr = re.search(r'("itemListElement":\s*\[)(.*?)(\n[ \t]*\])', text, re.S)
     if arr:
-        old = [u for u in re.findall(r'"url":"([^"]+)"', arr.group(1)) if REL not in u]
+        old = [u for u in re.findall(r'"url":"([^"]+)"', arr.group(2)) if REL not in u]
         lines, pos = [], 0
         for m in metas:
             pos += 1
@@ -371,7 +371,7 @@ def sync_blog(metas, today):
         for u in old:
             pos += 1
             lines.append(f'      {{"@type":"ListItem","position":{pos},"url":"{u}"}}')
-        text = text[:arr.start(1)] + "\n" + ",\n".join(lines) + "\n    " + text[arr.end(1):]
+        text = text[:arr.start(2)] + "\n" + ",\n".join(lines) + text[arr.end(2):]
 
     write(path, text)
     return total, drop
@@ -521,14 +521,29 @@ def cmd_publish(count, push=True):
     for slug in batch:
         state["published"][slug] = today
     save_json(STATE, state)
-    metas = sync(today)
+
+    try:
+        metas = sync(today)
+    except Exception:
+        for slug in batch:
+            state["published"].pop(slug, None)
+        save_json(STATE, state)
+        raise
 
     new_urls = [slug_url(s) for s in batch]
     msg = f"Publish {len(batch)} sourcing guide{'s' if len(batch) > 1 else ''} ({today})"
     if push:
-        subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
-        subprocess.run(["git", "commit", "-m", msg], cwd=ROOT, check=True)
-        subprocess.run(["git", "push", "origin", "HEAD"], cwd=ROOT, check=True)
+        try:
+            subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
+            subprocess.run(["git", "commit", "-m", msg], cwd=ROOT, check=True)
+            subprocess.run(["git", "push", "origin", "HEAD"], cwd=ROOT, check=True)
+        except subprocess.CalledProcessError:
+            # keep the queue honest: roll the batch back so the next run retries it
+            for slug in batch:
+                state["published"].pop(slug, None)
+            save_json(STATE, state)
+            sync(dt.date.today().isoformat())
+            raise SystemExit("git step failed — batch rolled back to the queue")
         subprocess.run(["bash", os.path.join(ROOT, "scripts/indexnow.sh")] + new_urls,
                        cwd=ROOT, check=False)
     print("published today:", ", ".join(batch))
