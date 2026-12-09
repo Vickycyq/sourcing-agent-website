@@ -1,0 +1,3 @@
+# Local publishing queue (unpublished drafts + state) — never deployed
+.queue/
+.DS_Store

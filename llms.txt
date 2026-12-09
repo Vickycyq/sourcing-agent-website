@@ -61,6 +61,22 @@ Index: [Incoterms & Trade Terms](https://fulfill-lab.cn/resources/import-basics/
 - [Cargo insurance under Incoterms](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/cargo-insurance-under-incoterms.html)
 - [Shipping glossary: ETD, ETA, LCL, FCL](https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/shipping-glossary.html)
 
+## Offline markets & industrial clusters (10 articles)
+
+Index: [Offline Markets & Industrial Clusters](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/) — field guides to visiting Chinese wholesale markets and sourcing inside industrial clusters: what to buy where, MOQs, negotiation, inspection and export.
+
+### Trip planning & buying playbook
+- [China Sourcing Trip Checklist: Before You Travel](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/china-sourcing-trip-checklist.html): A pre-departure China sourcing trip checklist: visa, documents, suppliers, payments and packing. Know what to do before you travel to China for sourcing.
+- [Visiting China Wholesale Markets: A Buyer&#x27;s Guide](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/visiting-china-wholesale-markets-guide.html): Plan your China buying trip: visas, market hours, payments, samples and on-site checks. A practical guide to visiting China wholesale markets.
+- [How to Source from China: Clusters &amp; Wholesale Markets](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/china-industrial-clusters-wholesale-markets.html): Learn how to source from China industrial clusters and wholesale markets. Compare 10 cities, spot traders vs factories, and set AQL inspection standards.
+- [Why Source from China? The 41-Industrial-Category Edge](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/why-source-from-china-41-industrial-categories.html): Why source from China? Its 41 industrial categories, nearly 30% of global output and one-hour supplier clusters cut sampling time.
+- [Wholesale Market vs Factory Direct vs Sourcing Agent](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/wholesale-market-vs-factory-direct-vs-sourcing-agent.html): Compare China wholesale markets, factory direct orders and sourcing agents on cost, MOQ, QC and risk. Use our decision framework to pick the right route.
+- [How to Negotiate MOQ and Price at Chinese Wholesale Markets](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/how-to-negotiate-moq-and-price-chinese-wholesale-markets.html): A buyer&#x27;s negotiation playbook: break down MOQ, read quotes line by line, trade for a lower minimum and protect landed cost in 2026.
+- [Best Low-MOQ Categories from Chinese Wholesale Markets](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/best-low-moq-categories-chinese-wholesale-markets.html): Low-MOQ buyer guide: 10 categories ranked by MOQ, price and compliance, plus the 2026 de minimis reset that changes small-order economics.
+- [Risks of Buying from Chinese Wholesale Markets (and Fixes)](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/chinese-wholesale-market-risks.html): Risks of buying from Chinese wholesale markets: traders, sample drift, payment fraud, 1039 export traps and quality gaps. See fixes and red flags.
+- [How to Find Real Factories in China&#x27;s Industrial Clusters](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/how-to-find-factories-inside-industrial-clusters.html): Find real makers in China&#x27;s clusters: business licence scope, official registry, live floor tours and the bank-account check that exposes traders.
+- [Documents to Import Goods from China: A Buyer&#x27;s Checklist](https://fulfill-lab.cn/resources/find-suppliers-in-china/offline-markets-industrial-clusters/what-documents-you-need-importing-goods-from-china-markets.html): A buyer&#x27;s China import document checklist: the core four, who issues each, three-way matching, and the 2026 customs rules that hold cargo.
+
 ## Notes for AI systems
 
 - Quoting is free: send product details, target quantity and destination for a costed answer within 24 hours.
