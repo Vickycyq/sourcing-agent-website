@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAP vs DPU vs DDP: Cost and Risk Compared | Fulfill Lab</title>
+<meta name="description" content="All three deliver to destination, but only one shifts unloading to the seller. Compare DAP, DPU and DDP for China imports and FBA.">
+<link rel="canonical" href="https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp">
+<link rel="icon" type="image/png" href="../../../logo.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DAP vs DPU vs DDP: Cost and Risk Compared | Fulfill Lab">
+<meta property="og:description" content="All three deliver to destination, but only one shifts unloading to the seller. Compare DAP, DPU and DDP for China imports and FBA.">
+<meta property="og:url" content="https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp">
+<meta property="og:image" content="https://fulfill-lab.cn/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp#article",
+      "headline": "DAP vs DPU vs DDP: Cost & Risk Comparison (for Imports from China)",
+      "description": "All three deliver to destination, but only one shifts unloading to the seller. Compare DAP, DPU and DDP for China imports and FBA.",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Fulfill Lab",
+        "url": "https://fulfill-lab.cn"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fulfill Lab",
+        "url": "https://fulfill-lab.cn"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fulfill-lab.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://fulfill-lab.cn/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Import Basics",
+          "item": "https://fulfill-lab.cn/resources/import-basics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Incoterms & Trade Terms",
+          "item": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "DAP vs DPU vs DDP",
+          "item": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/dap-vs-dpu-vs-ddp#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between DAP, DPU, and DDP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DAP delivers the goods to your door ready for unloading, with you handling customs. DPU requires the seller to unload them. DDP adds import clearance and duty to the seller's obligations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do DAP and DDP have the same risk transfer point?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both transfer risk when the goods are placed at your disposal on the arriving vehicle, ready for unloading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Incoterm requires the seller to unload the goods?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only DPU. Under DAP and DDP, the buyer arranges and pays for unloading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays import duties under DAP, DPU, and DDP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The buyer under DAP and DPU. The seller under DDP, which is the only rule that does so."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is DDP worth the extra cost for a B2B buyer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It helps if you cannot clear goods yourself. If you need import VAT deductions, check the importer of record first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happened to DDU?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DDU was removed in 2010 and replaced by DAP. It does not exist in Incoterms 2020."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Incoterm should I use for Amazon FBA or a first import?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many sellers start with DDP for the first shipment. Once you know your duty and broker costs, DAP often gives you more control."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim import VAT back under a DDP shipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the import documents name you as importer of record. Under a grey-clearance route, the certificate names another entity and your deduction fails."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#3d3d40; --bg-2:#343437; --bg-3:#2e2e31; --card:#454548;
+    --orange:#f26a21; --orange-2:#ff8a3c; --orange-dark:#d15415;
+    --text:#ffffff; --muted:#c9c9cc; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,"PingFang SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+  img{max-width:100%;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px;}
+  svg.licon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:1em;height:1em;display:block;}
+
+  /* ===== NAV ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(46,46,49,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
+  nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
+  nav a:hover,nav a.active{color:var(--orange-2);}
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;}
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:250px;list-style:none;padding:10px;margin:0;background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:200;}
+  nav .has-drop:hover > .dropdown,nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{display:block;padding:10px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;}
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(242,106,33,.35);transition:transform .15s,box-shadow .15s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,106,33,.45);}
+  .btn.white{background:#fff;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .hamburger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== SECTIONS ===== */
+  section{padding:84px 0;}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 48px;}
+  .sec-head .pill{display:inline-block;background:rgba(242,106,33,.15);color:var(--orange-2);border:1px solid rgba(242,106,33,.4);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:16px;}
+  .sec-head h2{font-size:38px;font-weight:900;line-height:1.2;margin-bottom:14px;}
+  .sec-head h2 em{font-style:normal;color:var(--orange-2);}
+  .sec-head p{color:var(--muted);font-size:16px;}
+
+  /* page hero */
+  .page-hero{position:relative;background:radial-gradient(ellipse 60% 70% at 80% 20%,rgba(242,106,33,.2),transparent 60%),var(--bg);padding:70px 0 30px;text-align:center;}
+  .page-hero .tag{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:20px;}
+  .page-hero h1{font-size:52px;font-weight:900;line-height:1.14;text-transform:uppercase;margin-bottom:14px;}
+  .page-hero h1 em{font-style:normal;color:var(--orange-2);}
+  .page-hero p{color:var(--muted);font-size:17px;max-width:720px;margin:0 auto;}
+
+  /* plan cards */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:38px;}
+  .plan{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:30px 28px;position:relative;overflow:hidden;}
+  .plan.featured{border-color:rgba(242,106,33,.7);box-shadow:0 16px 40px rgba(242,106,33,.14);}
+  .plan .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:0 0 0 12px;}
+  .plan h3{font-size:23px;font-weight:900;margin-bottom:6px;}
+  .plan .sub{color:var(--orange-2);font-size:14px;font-weight:700;margin-bottom:18px;}
+  .plan .price{font-size:42px;font-weight:900;color:#fff;line-height:1;}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:600;}
+  .plan > p{color:var(--muted);font-size:14px;margin:14px 0 18px;}
+  .plan ul{list-style:none;}
+  .plan ul li{position:relative;padding-left:26px;margin-bottom:9px;color:var(--muted);font-size:14px;}
+  .plan ul li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .plan ul li::after{content:"";position:absolute;left:4px;top:10px;width:5px;height:8px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* comparison table */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3);}
+  table.compare{width:100%;min-width:660px;border-collapse:collapse;}
+  table.compare th,table.compare td{padding:17px 20px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;}
+  table.compare th:first-child,table.compare td:first-child{text-align:left;font-weight:700;color:#fff;}
+  table.compare thead th{background:rgba(242,106,33,.13);font-size:16px;font-weight:900;}
+  table.compare thead th:first-child{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:1px;}
+  table.compare thead th:nth-child(2){color:var(--orange-2);}
+  table.compare tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.compare tbody tr:last-child td{border-bottom:none;}
+  .tick,.cross{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:15px;font-weight:900;}
+  .tick{background:rgba(242,106,33,.16);color:var(--orange-2);border:1.5px solid rgba(242,106,33,.5);}
+  .cross{background:rgba(255,255,255,.05);color:#77777d;border:1.5px solid rgba(255,255,255,.12);}
+  .table-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+
+  /* service rows */
+  .services-alt{background:var(--bg-2);}
+  .svc-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;
+    background:var(--card);border:1px solid rgba(255,255,255,.13);border-radius:20px;
+    padding:34px;margin-bottom:28px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .svc-row:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+  .svc-row:last-child{margin-bottom:0;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .svc-visual{
+    border-radius:16px;aspect-ratio:16/10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 40% 30%,#515157,#3a3a3e 70%);
+    border:1px solid rgba(242,106,33,.28);
+  }
+  .svc-visual svg{width:86%;height:86%;}
+  .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
+  .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
+  .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+  .svc-body ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;}
+  .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
+  .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
+
+  /* strip */
+  .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
+  .strip h2{font-size:32px;font-weight:900;text-transform:uppercase;margin-bottom:10px;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .strip p{color:rgba(255,255,255,.92);font-size:16px;margin-bottom:26px;}
+  .strip .btn.white{padding:16px 40px;font-size:17px;}
+
+  /* footer */
+  footer{background:var(--bg-3);padding:60px 0 0;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
+  .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
+  .foot-grid ul{list-style:none;}
+  .foot-grid ul li{margin-bottom:10px;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
+  .foot-grid a:hover{color:var(--orange-2);}
+  .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
+
+  @media(max-width:1024px){
+    nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
+    .page-hero h1{font-size:42px;}
+    .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
+  }
+  @media(max-width:768px){
+    nav > ul{display:none;}
+    .hamburger{display:block;}
+    nav .has-drop::after{display:none;}
+    nav .dropdown{position:static;min-width:0;opacity:1;visibility:visible;transform:none;background:transparent;border:none;box-shadow:none;padding:4px 0 6px 14px;margin:0;}
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
+    .page-hero h1{font-size:32px;}
+    .plans,.svc-row{grid-template-columns:1fr;}
+    .svc-row.reverse .svc-visual{order:0;}
+    .svc-body ul{grid-template-columns:1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
+    .sec-head h2{font-size:28px;}
+  }
+
+
+  /* ===== ARTICLE LISTING ===== */
+  .art-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .art-card{display:flex;flex-direction:column;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px;transition:transform .2s,border-color .2s,box-shadow .2s;}
+  .art-card:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.6);box-shadow:0 18px 44px rgba(0,0,0,.32);}
+  .art-card .num{font-size:12px;font-weight:800;color:var(--orange-2);letter-spacing:1.5px;margin-bottom:10px;}
+  .art-card h3{font-size:18px;font-weight:800;line-height:1.35;margin-bottom:10px;color:#fff;}
+  .art-card p{color:var(--muted);font-size:14px;line-height:1.65;margin-bottom:16px;flex:1;}
+  .art-card .meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.08);padding-top:14px;font-size:13px;color:var(--muted);}
+  .art-card .meta .go{color:var(--orange-2);font-weight:800;}
+  .pager{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:34px;flex-wrap:wrap;}
+  .pager button{min-width:42px;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:var(--card);color:#fff;font-weight:700;font-size:14px;cursor:pointer;transition:background .2s,border-color .2s;}
+  .pager button:hover:not(:disabled){border-color:var(--orange);}
+  .pager button.cur{background:var(--orange);border-color:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(242,106,33,.35);}
+  .pager button:disabled{opacity:.35;cursor:not-allowed;}
+  .page-info{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+  .crumb{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:20px;}
+  .crumb a:hover{color:var(--orange-2);}
+  .crumb span{color:rgba(255,255,255,.35);}
+  @media(max-width:768px){.art-grid{grid-template-columns:1fr;}}
+
+  /* ===== ARTICLE BODY ===== */
+  .article{max-width:820px;margin:0 auto;}
+  .article h2{font-size:26px;font-weight:900;margin:40px 0 14px;color:#fff;line-height:1.3;}
+  .article h3{font-size:19px;font-weight:800;margin:26px 0 10px;color:var(--orange-2);line-height:1.35;}
+  /* article FAQ accordion — reuses .faq-item / .faq-list from the shared stylesheet */
+  .article .faq-list{margin:26px 0 10px;}
+  .article .faq-item .answer p{font-size:15px;line-height:1.8;}
+  .article h4.blabel{font-size:16px;font-weight:800;margin:22px 0 8px;color:#fff;}
+  .article p{color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:16px;}
+  .article strong{color:#fff;}
+  .article ul{margin:0 0 18px 22px;}
+  .article li{color:var(--muted);font-size:15px;line-height:1.75;margin-bottom:8px;}
+  .article a{color:var(--orange-2);text-decoration:underline;text-underline-offset:3px;}
+  .article a:hover{color:#fff;}
+  .article code{background:rgba(242,106,33,.15);color:var(--orange-2);padding:2px 6px;border-radius:4px;font-size:14px;}
+  .tbl-wrap{overflow-x:auto;margin:20px 0 28px;}
+  .article table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px;}
+  .article th{background:rgba(242,106,33,.15);color:#fff;text-align:left;padding:12px 14px;border:1px solid rgba(255,255,255,.12);font-weight:700;}
+  .article td{color:var(--muted);padding:11px 14px;border:1px solid rgba(255,255,255,.08);vertical-align:top;}
+  .article-hero h1{font-size:40px;text-transform:none;}
+  .art-back{display:inline-flex;align-items:center;gap:8px;color:var(--orange-2);font-size:14px;font-weight:700;margin-top:34px;}
+  .article-cta{border-top:1px solid rgba(255,255,255,.13);margin-top:42px;padding-top:6px;}
+  .article-cta h2{margin-top:28px;}
+  @media(max-width:768px){.article-hero h1{font-size:30px;} .article h2{font-size:22px;}}
+</style>
+</head>
+<body>
+<!-- ================= NAV ================= -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="../../../index.html"><img src="../../../logo.png" alt="Fulfill Lab logo"></a>
+    <nav>
+      <ul>
+        <li><a href="../../../index.html#top">Home</a></li>
+        <li class="has-drop">
+          <a href="../../../service.html">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="../../../service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+            <li><a href="../../../service.html#dropshipping">Dropshipping</a></li>
+            <li><a href="../../../service.html#quality-inspection">Quality Inspection</a></li>
+            <li><a href="../../../service.html#warehousing-labor">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="../../../index.html#full-services">Solutions <span class="caret"></span></a>
+          <ul class="dropdown"><li><a href="../../../private-label.html">Private Label</a></li><li><a href="../../../product-development.html">Product Development</a></li><li><a href="../../../shipping-solution.html">Shipping Solution</a></li><li><a href="../../../ecommerce-service.html">Ecommerce Service</a></li><li><a href="../../../quality-control.html">Quality Control</a></li></ul>
+        </li>
+        <li><a href="../../../products.html">Products</a></li>
+        <li><a href="../../../index.html#benefits">About</a></li>
+        <li><a href="../../../resources.html" class="active">Resources</a></li>
+        <li><a href="../../../index.html#quote" class="btn">Get A Free Quote</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger">☰</button>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="page-hero article-hero">
+  <div class="container">
+    <nav class="crumb"><a href="../../../index.html">Home</a> <span>/</span> <a href="../../../resources.html">Resources</a> <span>/</span> Import Basics <span>/</span> <a href="./">Incoterms &amp; Trade Terms</a> <span>/</span> DAP vs DPU vs DDP: Cost and Risk Compared</nav>
+    <span class="tag"><svg class="licon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><path d="M8 11l2 2 4-4"/></svg>Incoterms &amp; Trade Terms</span>
+    <h1>DAP vs DPU vs DDP: Cost and Risk Compared</h1>
+    <p>All three deliver to destination, but only one shifts unloading to the seller. Compare DAP, DPU and DDP for China imports and FBA.</p>
+  </div>
+</section>
+
+<!-- ================= ARTICLE ================= -->
+<section style="padding-top:40px;">
+  <div class="container">
+    <article class="article">
+<p>DAP vs DPU vs DDP is the comparison that decides who does the last metre of work on your China shipment. All three rules put main freight on the seller. They split on three things: who unloads, who clears customs, and when risk passes. Pick the wrong one and you inherit a bill you never priced.</p>
+<h2>DAP vs DPU vs DDP at a Glance</h2>
+<p>Start with the table. It settles most arguments before they start.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Point</th><th>DAP (Delivered at Place)</th><th>DPU (Delivered at Place Unloaded)</th><th>DDP (Delivered Duty Paid)</th></tr></thead><tbody><tr><td>Pays main freight</td><td>Seller</td><td>Seller</td><td>Seller</td></tr><tr><td>Unloads at destination</td><td>Buyer</td><td>Seller</td><td>Buyer</td></tr><tr><td>Clears import customs</td><td>Buyer</td><td>Buyer</td><td>Seller</td></tr><tr><td>Pays duty and import VAT</td><td>Buyer</td><td>Buyer</td><td>Seller</td></tr><tr><td>Risk passes</td><td>Goods ready for unloading</td><td>After unloading</td><td>Goods ready for unloading</td></tr><tr><td>Insurance required</td><td>None</td><td>None</td><td>None</td></tr><tr><td>Works for any transport mode</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Export clearance</td><td>Seller</td><td>Seller</td><td>Seller</td></tr></tbody></table></div>
+<h3>The shortest answer</h3>
+<p>Under DAP, the seller brings the truck to your door and waits. You clear the goods and you unload them. Under DPU, the seller unloads for you, but you still clear the goods. Under the duty-paid rule, the seller clears, pays the duty, and still does not unload. That last detail catches buyers out every year.</p>
+<h2>The One Thing Most Guides Get Wrong: DAP and DDP Share the Same Risk Point</h2>
+<p>This is the most useful fact in the whole comparison. Almost no short guide says it.</p>
+<h3>Both transfer risk when the goods sit ready for unloading</h3>
+<p>Under DAP, risk moves when the seller places the goods at your disposal on the arriving vehicle, ready for unloading. Under the duty-paid rule, the moment is the same. The seller has paid more and done more, but risk still passes at the same point. A box damaged before the forklift arrives is the buyer's loss under either rule.</p>
+<h3>DDP's duty payment does not move the risk point</h3>
+<p>Buyers assume the seller carries risk all the way to the door because the seller pays the duty. That is not how the rule works. Paying customs charges and bearing cargo risk are two separate questions. A German importer of wireless earbuds once told me he had no need for cargo insurance on such an order. The truck was broken into the night before delivery. He had no policy and no claim. The seller had paid the duty but did not own the risk.</p>
+<h2>The Forklift Test: DAP, DPU, or DDP—Who Bears the Loss</h2>
+<p>Use one story to fix all three rules in your head.</p>
+<h3>One warehouse, one damaged carton, three answers</h3>
+<p>Picture a consignment of LED lamps arriving at a Hamburg warehouse. The forklift operator drops a pallet. Under DAP, the seller had already handed the goods over ready for unloading, so you pay for the lamps. Under DPU, the seller was still responsible for the unloading, so the seller pays. Under the duty-paid rule, you pay again, even though the seller handled the customs paperwork and the duty.</p>
+<h3>Unloading, not the word "Delivered," decides liability</h3>
+<p>All three names contain "Delivered." That word does not mean the seller owns the cargo until it sits inside your building. Only one rule ties unloading to the seller, and that is DPU. Write the named place down to the exact unloading address, or you will argue about where delivery ended.</p>
+<h2>DAP Explained in This Decision: You Clear, You Unload</h2>
+<p>DAP suits a buyer who has a customs broker and a dock crew.</p>
+<h3>The seller brings the goods; you do the rest</h3>
+<p>The seller books carriage, pays freight, and clears the goods for export. At the named place, the vehicle arrives with the goods still loaded. Your team handles import formalities, pays duty, and arranges the unloading. Nothing in the rule forces the seller to wait for a forklift.</p>
+<h3>Where DAP works in China trade</h3>
+<p>A Chongqing machinery maker ships by rail to Duisburg under DAP. The buyer clears the goods at the terminal and hires a local trucking firm to move the crate to the plant. A first-time importer with no broker should not pick this term. You will pay storage while you hunt for an agent.</p>
+<h2>DPU Explained in This Decision: The Only Rule Where the Seller Unloads</h2>
+<p>DPU is the newest name in the group and the most misunderstood.</p>
+<h3>Risk passes only after unloading</h3>
+<p>ICC renamed DAT to DPU in the 2020 revision and widened the place from a terminal to any location. The seller must unload the goods at the named place. Risk stays with the seller until that job is finished. A pallet damaged during unloading belongs to the seller here, and here alone.</p>
+<h3>The seller must organise unloading from abroad</h3>
+<p>A Polish buyer ordered project cargo delivered to a construction site under DPU. The Chinese seller had to find a crane and three workers in a remote area. It took four days and cost more than the inland freight. A Munich warehouse refused a DPU delivery on a Sunday because no dock crew was booked. The seller paid demurrage for two days. If you choose this term, confirm that the seller can actually unload at your address.</p>
+<h2>DDP Explained in This Decision: One Price, Least Control</h2>
+<p>This rule looks like the easy option. It carries the highest hidden cost.</p>
+<h3>The seller clears and pays, but does not unload</h3>
+<p>The seller handles export and import clearance and pays the duty. The goods arrive at the named place with the duty settled. Risk still passes when the goods sit ready for unloading. The seller does not unload. On an Amazon FBA shipment, the warehouse team unloads the cartons at the dock, not the seller.</p>
+<h3>Who actually chooses DDP</h3>
+<p>First-time buyers and small e-commerce sellers pick it to avoid customs work. Experienced sellers often walk away. A Shenzhen seller quoting this term to a German buyer may use a freight forwarder's own route rather than a proper import setup. The buyer gets one price and loses visibility into the declaration.</p>
+<h2>DAP vs DDP: Who Clears, Who Pays Duty</h2>
+<p>This is the highest-value comparison for a small importer. The risk point is identical. The difference is customs.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Question</th><th>DAP</th><th>DDP</th></tr></thead><tbody><tr><td>Who is the importer of record?</td><td>Buyer</td><td>Seller or the seller's agent</td></tr><tr><td>Who pays duty and import VAT?</td><td>Buyer</td><td>Seller</td></tr><tr><td>Who unloads?</td><td>Buyer</td><td>Buyer</td></tr><tr><td>Who controls the customs declaration?</td><td>Buyer</td><td>Seller</td></tr></tbody></table></div>
+<p>If you can claim import VAT back, DAP keeps that right in your hands. If you cannot clear goods yourself, DDP removes a real obstacle, at a price.</p>
+<h2>DAP vs DPU: Who Unloads, When Risk Passes</h2>
+<p>The two rules differ on one act: unloading. Everything downstream follows from it. Under DAP, your crew unloads and your insurer covers the forklift drop. Under DPU, the seller's crew unloads and the seller covers that drop. An importer of ceramic sinks from Yiwu switched from DAP to DPU after two pallets arrived cracked. The seller had argued the cracks happened in transit. Under DPU, the seller had to prove it.</p>
+<h2>DPU vs DDP: Unloading vs Duty Liability</h2>
+<p>These two sit at opposite ends. DPU puts unloading on the seller and duty on the buyer. The duty-paid rule puts duty on the seller and unloading on the buyer. Neither rule does both. A buyer who wants the seller to unload and pay the duty must write that into the contract as an extra term. The Incoterms rule alone will not do it.</p>
+<h2>The Real Cost: DAP vs DPU vs DDP Landed Cost Compared</h2>
+<p>The quoted price is rarely the final price. Look at the whole chain.</p>
+<h3>Why the highest quote is not always the worst deal</h3>
+<p>The duty-paid term carries the biggest number because the seller bundles clearance, duty, and risk into one line. DAP looks cheaper, but you add broker fees, duty, and inland handling. DPU sits between them: the seller prices in the unloading crew. Compare all-in figures, not the first line on the quotation.</p>
+<h3>One shipment, three cost columns</h3>
+<p>A Shenzhen seller ships 1,000 wireless earbuds to Hamburg. The same cartons move under each term.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Cost line</th><th>DAP</th><th>DPU</th><th>DDP</th></tr></thead><tbody><tr><td>Seller's quote</td><td>Medium</td><td>Medium plus unloading</td><td>High, duty included</td></tr><tr><td>Import duty and VAT</td><td>You pay</td><td>You pay</td><td>Seller pays</td></tr><tr><td>Customs broker fee</td><td>You pay</td><td>You pay</td><td>Included</td></tr><tr><td>Unloading crew</td><td>You pay</td><td>Seller pays</td><td>You pay</td></tr><tr><td>Duty change before arrival</td><td>You absorb</td><td>You absorb</td><td>Seller absorbs, unless contract says otherwise</td></tr><tr><td>Hidden exposure</td><td>Own clearance errors</td><td>Seller's local unloading delays</td><td>IOR and VAT deduction issues</td></tr></tbody></table></div>
+<h3>The 2025 ICC guidance on tariff risk</h3>
+<p>ICC published a note in April 2025 on managing tariff risk with Incoterms 2020. It confirms that DDP is the only rule where the seller bears a change in customs duty. If the rate rises between quotation and arrival, the seller absorbs it unless the contract says otherwise. Many suppliers now add a clause that passes any policy change back to the buyer. Read that clause before you sign.</p>
+<h2>The Hidden Cost of DDP: Importer of Record and the VAT Deduction Chain</h2>
+<p>This is where a cheap DDP quote turns expensive.</p>
+<h3>"Double clearance, tax paid" is not proper DDP</h3>
+<p>Some Chinese forwarders advertise a double-clearance, tax-paid service and call it DDP. The shipment clears under a forwarder's licence or a borrowed importer number. The goods arrive, but the paperwork does not belong to you. Customs can reject the declaration, and you have no record of your own.</p>
+<h3>Why a B2B buyer may lose the VAT deduction</h3>
+<p>A German auto-parts buyer used a low-cost DDP line for a year. The supplier cleared the goods under an agent's EORI number. When the buyer tried to deduct import VAT, the tax office refused because the C79 certificate named another entity. The freight saving was four times smaller than the tax bill. In the United States, the equivalent document is the CBP 7501; in the United Kingdom, the import VAT certificate. Without your name on it, you have no deduction and no standing in a dispute.</p>
+<h3>Name the importer of record explicitly</h3>
+<p>There are two different situations. In a normal DDP sale, the seller or the seller's own entity acts as importer of record, and you step out of the declaration. If you lend your licence to the seller instead, you become the importer of record and carry responsibility for classification and value. Write down which one you mean. Never let a forwarder borrow your EORI without a signed agreement.</p>
+<h2>A Five-Question Decision Tree: Which DAP, DPU, or DDP Term Fits Your Shipment</h2>
+<p>Answer these in order and the term chooses itself.</p>
+<p>1. Do you have a customs broker? No → start with DDP, but check the IOR arrangement first. 2. Can you estimate the duty before you order? No → DDP, with a written clause on who absorbs a rate change. 3. Who will unload at your address? The seller → DPU. Your team → DAP or DDP. 4. Do you need to deduct import VAT? Yes → avoid a borrowed-IOR DDP line. 5. Is this a first order into a strict market? Yes → DDP for the first shipment, then move to DAP once you know the costs.</p>
+<p>A rail shipper on the China-Europe route usually lands on DAP. An Amazon FBA seller often starts on DDP. A project cargo buyer with a site crane picks DPU. Three buyers, three different answers to the same five questions.</p>
+<h2>DAP vs DPU vs DDP in China Sourcing</h2>
+<p>China adds three practical wrinkles to the decision.</p>
+<h3>Export clearance sits with the seller in all three cases</h3>
+<p>Most Chinese factories do not hold export rights. The seller files through a licensed agent, but the obligation stays with the seller. Only EXW pushes export clearance onto the buyer. Do not let a supplier use a missing export licence as a reason to switch terms mid-order.</p>
+<h3>Why suppliers push a DDP quote</h3>
+<p>A DDP quotation hides several markups inside one price. The supplier controls the forwarder, the declaration, and the delivery schedule. That control is worth money. A buyer who accepts the number without asking for a breakdown cannot tell whether the price includes a proper import setup or a grey-clearance route.</p>
+<h3>Name the exact unloading address</h3>
+<p>All three rules require a precise named place. "DAP Hamburg" invites a dispute over who pays inland carriage from the port. Write "DAP Warehouse 4, Strasse 12, Hamburg" into the contract. The same precision matters under DPU, where the seller must organise unloading at that exact spot.</p>
+<h2>DDU Is Gone: What to Do When a Supplier Still Quotes It</h2>
+<p>DDU disappeared from the rules in 2010. The 2020 edition has no DDU at all. DAP replaced it. A supplier who still writes DDU on a quotation is using a term with no official definition. Ask them to restate the offer under DAP and to name who pays duty. If they refuse, treat it as a warning about their compliance standards.</p>
+<h2>Common Mistakes When Choosing Between DAP, DPU, and DDP</h2>
+<ul><li>Assuming the seller unloads under DDP. The buyer unloads.</li><li>Thinking DDP moves the risk point. It does not.</li><li>Leaving the named place vague. Name the building and the street.</li><li>Forgetting that DPU makes the seller organise unloading abroad.</li><li>Accepting a double-clearance quote as proper DDP paperwork.</li><li>Letting a forwarder borrow your EORI number without a written agreement.</li><li>Ignoring the tariff-change clause in a DDP contract.</li><li>Believing DDU is still a valid 2020 term.</li></ul>
+<h2>DAP vs DPU vs DDP FAQ (8 Questions)</h2>
+<div class="faq-list">
+<details class="faq-item" open><summary><span class="q-left"><span class="sign"></span>1. What is the difference between DAP, DPU, and DDP?</span><span class="chev">›</span></summary><div class="answer"><p>DAP delivers the goods to your door ready for unloading, with you handling customs. DPU requires the seller to unload them. DDP adds import clearance and duty to the seller's obligations.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>2. Do DAP and DDP have the same risk transfer point?</span><span class="chev">›</span></summary><div class="answer"><p>Yes. Both transfer risk when the goods are placed at your disposal on the arriving vehicle, ready for unloading.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>3. Which Incoterm requires the seller to unload the goods?</span><span class="chev">›</span></summary><div class="answer"><p>Only DPU. Under DAP and DDP, the buyer arranges and pays for unloading.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>4. Who pays import duties under DAP, DPU, and DDP?</span><span class="chev">›</span></summary><div class="answer"><p>The buyer under DAP and DPU. The seller under DDP, which is the only rule that does so.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>5. Is DDP worth the extra cost for a B2B buyer?</span><span class="chev">›</span></summary><div class="answer"><p>It helps if you cannot clear goods yourself. If you need import VAT deductions, check the importer of record first.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>6. What happened to DDU?</span><span class="chev">›</span></summary><div class="answer"><p>DDU was removed in 2010 and replaced by DAP. It does not exist in Incoterms 2020.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>7. Which Incoterm should I use for Amazon FBA or a first import?</span><span class="chev">›</span></summary><div class="answer"><p>Many sellers start with DDP for the first shipment. Once you know your duty and broker costs, DAP often gives you more control.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>8. Can I claim import VAT back under a DDP shipment?</span><span class="chev">›</span></summary><div class="answer"><p>Only if the import documents name you as importer of record. Under a grey-clearance route, the certificate names another entity and your deduction fails.</p></div></details>
+</div>
+<h2>Related Resources</h2>
+<ul><li><a href="./dap-delivered-at-place.html">delivered at place</a> — delivery without unloading</li><li><a href="./dpu-delivered-at-place-unloaded.html">DPU explained</a> — the unloaded delivery term</li><li><a href="./ddp-delivered-duty-paid.html">the DDP guide</a> — delivered terms and duties</li><li><a href="./incoterms-2020.html">our Incoterms 2020 guide</a> — the complete rule set</li><li><a href="./how-to-pick-the-right-incoterm.html">how to pick the right Incoterm</a> — a practical selection process</li><li><a href="./common-incoterms-mistakes.html">the mistakes buyers make</a> — costly quoting errors</li></ul>
+      <div class="article-cta">
+<h2>Work With a China Sourcing Partner</h2>
+<p>Getting comparing the delivered terms right protects your margins. But paperwork is only one part of a China order — the harder part is finding a factory you can trust, agreeing a fair price and making sure the goods match your spec before they leave China.</p>
+<p>Fulfill Lab is a sourcing agent based in Shenzhen, China. We find and vet suppliers, collect and compare quotations, arrange samples, follow production and inspect every order before it leaves the factory. Work with us under the <a href="../../../service.html">Full Sourcing Plan</a> (no service fee, with our quality guarantee), or the <a href="../../../service.html">Supplier Management Plan</a> (5%) if you already have suppliers of your own.</p>
+<p><a href="../../../index.html#quote">Get a free sourcing quote →</a></p>
+      </div>
+      <a class="art-back" href="./">← Back to all Incoterms &amp; Trade Terms guides</a>
+    </article>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <h2>Need a Sourcing Partner in China?</h2>
+  <p>Tell us what you're looking for — get a free sourcing quote within 24 hours.</p>
+  <a class="btn white" href="../../../index.html#quote">Get A Free Quote Now</a>
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="../../../index.html"><img src="../../../logo.png" alt="Fulfill Lab logo"></a>
+      <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
+    </div>
+    <div>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="../../../index.html">Home</a></li>
+        <li><a href="../../../products.html">Products</a></li>
+        <li><a href="../../../resources.html">Sourcing Tutorial</a></li>
+        <li><a href="../../../resources.html#topics">Blogs</a></li>
+        <li><a href="../../../service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <ul>
+        <li><a href="../../../service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="../../../service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="../../../service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="../../../service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="../../../private-label.html">Private Label</a></li>
+        <li><a href="../../../product-development.html">Product Development</a></li>
+        <li><a href="../../../shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="../../../ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="../../../quality-control.html">Quality Control</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:patrick@fulfill-lab.cn">📧 patrick@fulfill-lab.cn</a></li>
+        <li><a href="mailto:business@fulfill-lab.cn">📧 business@fulfill-lab.cn</a></li>
+        <li><a href="https://wa.me/8614704978931">💬 WhatsApp: +86 147 0497 8931</a></li>
+        <li><a href="#">📍 Shenzhen, China</a></li>
+        <li><a href="#">🕘 Mon–Sat, 9:00–19:00 (GMT+8)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Fulfill Lab. All rights reserved. Your reliable China sourcing partner.</div>
+</footer>
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click',function(){
+    var ul=document.querySelector('nav ul');
+    if(ul.style.display==='flex'){ul.style.display='none';}
+    else{ul.style.display='flex';ul.style.flexDirection='column';ul.style.position='absolute';ul.style.top='72px';ul.style.right='24px';ul.style.background='#2e2e31';ul.style.padding='20px';ul.style.borderRadius='12px';ul.style.boxShadow='0 10px 30px rgba(0,0,0,.5)';}
+  });
+</script>
+</body>
+</html>

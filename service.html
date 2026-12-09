@@ -130,6 +130,7 @@
     border:1px solid rgba(242,106,33,.28);
   }
   .svc-visual svg{width:86%;height:86%;}
+  .svc-visual img{width:100%;height:100%;object-fit:cover;display:block;}
   .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
   .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
   .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
@@ -137,6 +138,46 @@
   .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
   .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
   .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
 
   /* strip */
   .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
@@ -146,11 +187,11 @@
 
   /* footer */
   footer{background:var(--bg-3);padding:60px 0 0;}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
   .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
   .foot-grid ul{list-style:none;}
   .foot-grid ul li{margin-bottom:10px;}
-  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
   .foot-grid a:hover{color:var(--orange-2);}
   .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
   .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
@@ -159,6 +200,7 @@
     nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
     .page-hero h1{font-size:42px;}
     .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
   }
   @media(max-width:768px){
     nav > ul{display:none;}
@@ -171,7 +213,10 @@
     .plans,.svc-row{grid-template-columns:1fr;}
     .svc-row.reverse .svc-visual{order:0;}
     .svc-body ul{grid-template-columns:1fr;}
-    .foot-grid{grid-template-columns:1fr 1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
     .sec-head h2{font-size:28px;}
   }
 </style>
@@ -197,16 +242,16 @@
         <li class="has-drop">
           <a href="index.html#full-services">Solutions <span class="caret"></span></a>
           <ul class="dropdown">
-            <li><a href="index.html#services">Private label</a></li>
-            <li><a href="index.html#services">Product Development</a></li>
-            <li><a href="index.html#full-services">Shipping solution</a></li>
-            <li><a href="index.html#full-services">Amazon FBA</a></li>
-            <li><a href="index.html#benefits">Quality control</a></li>
+            <li><a href="private-label.html">Private label</a></li>
+            <li><a href="product-development.html">Product Development</a></li>
+            <li><a href="shipping-solution.html">Shipping solution</a></li>
+            <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+            <li><a href="quality-control.html">Quality control</a></li>
           </ul>
         </li>
-        <li><a href="index.html#products">Products</a></li>
+        <li><a href="products.html">Products</a></li>
         <li><a href="index.html#benefits">About</a></li>
-        <li><a href="index.html#process">Resources</a></li>
+        <li><a href="resources.html">Resources</a></li>
         <li><a href="index.html#quote" class="btn">Get A Free Quote</a></li>
       </ul>
     </nav>
@@ -300,37 +345,7 @@
 
     <!-- 1: image left -->
     <article class="svc-row" id="sourcing-procurement">
-      <div class="svc-visual">
-        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="dots1" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="rgba(255,255,255,.09)"/></pattern>
-          </defs>
-          <rect width="400" height="250" fill="url(#dots1)"/>
-          <g fill="none" stroke="rgba(242,106,33,.85)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M78 158V96l30-18 30 18v62"/>
-            <path d="M78 96h60M108 78v80"/>
-            <path d="M88 112h14v16H88zM114 112h14v16h-14zM88 136h14v14H88zM114 136h14v14h-14z"/>
-            <path d="M168 158V110l22-14 22 14v48"/>
-            <path d="M168 124h44M190 96v62"/>
-            <path d="M216 158h92v-34l-14-10v-26l-16-8-16 8v26l-14 10v34z"/>
-            <path d="M216 124h92M246 88v34M278 88v34"/>
-          </g>
-          <g fill="rgba(242,106,33,.14)" stroke="rgba(242,106,33,.45)" stroke-width="1.6">
-            <circle cx="286" cy="168" r="34"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.85)" stroke-width="2.6" stroke-linecap="round">
-            <circle cx="278" cy="160" r="17"/>
-            <path d="M290 172l14 14"/>
-            <path d="M271 160l5 5 10-11"/>
-          </g>
-          <g fill="none" stroke="rgba(242,106,33,.55)" stroke-width="2" stroke-dasharray="6 6">
-            <path d="M138 148 Q190 110 240 140"/>
-          </g>
-          <g fill="rgba(255,255,255,.75)" font-size="13" font-family="Arial,sans-serif" font-weight="700">
-            <text x="72" y="184">FACTORY</text><text x="222" y="184">SUPPLIERS</text>
-          </g>
-        </svg>
-      </div>
+      <div class="svc-visual"><img src="images/service-sourcing.jpg" alt="Production line at a partner factory running a sourcing order" loading="lazy"></div>
       <div class="svc-body">
         <h3><span>01 /</span>Sourcing and Procurement</h3>
         <p>Tell us what you need — we find the right factory at the right price. Our team researches the market, shortlists qualified suppliers, negotiates terms and coordinates samples before any order is placed.</p>
@@ -345,37 +360,7 @@
 
     <!-- 2: image right -->
     <article class="svc-row reverse" id="dropshipping">
-      <div class="svc-visual">
-        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="dots2" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="rgba(255,255,255,.09)"/></pattern>
-          </defs>
-          <rect width="400" height="250" fill="url(#dots2)"/>
-          <g fill="none" stroke="rgba(242,106,33,.85)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M130 108h140l-8 92H138z"/>
-            <path d="M130 108l18-26h104l18 26"/>
-            <path d="M200 82v118"/>
-            <path d="M130 132h140"/>
-            <rect x="182" y="140" width="36" height="24" rx="3"/>
-            <path d="M188 148h24M188 154h16"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M62 76l58-24-18 50-10-18-14 6z"/>
-            <path d="M92 84l-8 22"/>
-          </g>
-          <g fill="none" stroke="rgba(242,106,33,.6)" stroke-width="2" stroke-dasharray="6 6">
-            <path d="M104 84 Q150 60 176 76"/>
-            <path d="M284 168 Q330 152 348 116"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M320 116h30v24h-30z"/>
-            <path d="M320 124h30M335 116v24"/>
-          </g>
-          <g fill="rgba(255,255,255,.75)" font-size="13" font-family="Arial,sans-serif" font-weight="700">
-            <text x="164" y="224">PACK &amp; SHIP DIRECT</text>
-          </g>
-        </svg>
-      </div>
+      <div class="svc-visual"><img src="images/service-dropshipping.jpg" alt="Warehouse racking holding client stock packed in polybags" loading="lazy"></div>
       <div class="svc-body">
         <h3><span>02 /</span>Dropshipping</h3>
         <p>We store your products, pick and pack each order, and ship directly to your customers worldwide — with your branding. No inventory risk, no warehouse of your own, no operational headache.</p>
@@ -390,34 +375,7 @@
 
     <!-- 3: image left -->
     <article class="svc-row" id="quality-inspection">
-      <div class="svc-visual">
-        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="dots3" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="rgba(255,255,255,.09)"/></pattern>
-          </defs>
-          <rect width="400" height="250" fill="url(#dots3)"/>
-          <g fill="none" stroke="rgba(242,106,33,.85)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="168" cy="122" r="66"/>
-            <path d="M214 168l30 30"/>
-            <path d="M138 122l20 20 38-44"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2" stroke-linecap="round">
-            <path d="M92 112h26M92 128h20M92 144h26"/>
-            <circle cx="168" cy="60" r="5"/>
-          </g>
-          <g fill="none" stroke="rgba(242,106,33,.8)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M278 68h58v118a8 8 0 0 1-8 8h-42a8 8 0 0 1-8-8z"/>
-            <path d="M292 68V56h30v12"/>
-            <path d="M292 100h30M292 122h30M292 144h20"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M294 174l8 8 16-18"/>
-          </g>
-          <g fill="rgba(255,255,255,.75)" font-size="13" font-family="Arial,sans-serif" font-weight="700">
-            <text x="120" y="224">BEFORE IT SHIPS</text>
-          </g>
-        </svg>
-      </div>
+      <div class="svc-visual"><img src="images/service-quality-inspection.jpg" alt="Cookware inspection with a handle defect marked in red" loading="lazy"></div>
       <div class="svc-body">
         <h3><span>03 /</span>Quality Inspection</h3>
         <p>Nothing leaves China without passing our checks. We inspect before, during and after production — verifying materials, workmanship, quantities and packaging against your specs, with detailed photo reports.</p>
@@ -432,35 +390,7 @@
 
     <!-- 4: image right -->
     <article class="svc-row reverse" id="warehousing-labor">
-      <div class="svc-visual">
-        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="dots4" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="rgba(255,255,255,.09)"/></pattern>
-          </defs>
-          <rect width="400" height="250" fill="url(#dots4)"/>
-          <g fill="none" stroke="rgba(242,106,33,.85)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M78 62h210v140H78z"/>
-            <path d="M78 108h210M78 154h210"/>
-            <path d="M148 62v140M218 62v140"/>
-            <rect x="92" y="74" width="42" height="28" rx="2"/>
-            <rect x="160" y="120" width="42" height="28" rx="2"/>
-            <rect x="230" y="166" width="42" height="28" rx="2"/>
-            <path d="M92 88h42M160 134h42M230 180h42"/>
-          </g>
-          <g fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="316" cy="94" r="12"/>
-            <path d="M304 92h24M316 106v34"/>
-            <path d="M316 116l-18 14M316 116l18 10"/>
-            <path d="M316 140v22M300 162h32"/>
-          </g>
-          <g fill="none" stroke="rgba(242,106,33,.55)" stroke-width="2" stroke-dasharray="6 6">
-            <path d="M274 130 Q300 140 306 128"/>
-          </g>
-          <g fill="rgba(255,255,255,.75)" font-size="13" font-family="Arial,sans-serif" font-weight="700">
-            <text x="118" y="224">STORAGE &amp; LABOR SUPPORT</text>
-          </g>
-        </svg>
-      </div>
+      <div class="svc-visual"><img src="images/service-warehousing.jpg" alt="Labeled and shrink-wrapped cartons ready for dispatch" loading="lazy"></div>
       <div class="svc-body">
         <h3><span>04 /</span>Warehousing and Labor</h3>
         <p>Flexible storage and hands-on labor support right where your goods are made. Consolidate shipments from multiple suppliers, relabel or assemble products, and ship when you're ready.</p>
@@ -472,6 +402,93 @@
         </ul>
       </div>
     </article>
+  </div>
+</section>
+
+<!-- ================= HOW TO USE ================= -->
+<section class="how" id="how-it-works">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Getting Started</span>
+      <h2>How to Use <em>Our Service</em></h2>
+      <p>From your first message to delivery at your door — here's how the process works.</p>
+    </div>
+    <div class="steps4">
+      <div class="step-card">
+        <div class="ico">
+          <svg class="licon" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+        </div>
+        <h4><span>Step 1:</span> Send Us an Inquiry</h4>
+        <p>Share what you're looking for. Our support team listens to your needs and pairs you with a dedicated sourcing agent.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico">
+          <svg class="licon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="11" x2="12" y2="17"/><line x1="9" y1="14" x2="15" y2="14"/></svg>
+        </div>
+        <h4><span>Step 2:</span> Get a Free Quote</h4>
+        <p>We'll send you a detailed, no-obligation quotation so you can stack it up against offers from your current suppliers.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico">
+          <svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h4><span>Step 3:</span> Samples &amp; Production Updates</h4>
+        <p>We gather the best supplier options, arrange samples for your review, and keep you in the loop on production progress.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico">
+          <svg class="licon" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M9 9l2 2 4-4"/></svg>
+        </div>
+        <h4><span>Step 4:</span> Inspection &amp; Shipping</h4>
+        <p>Every order gets a thorough check at our warehouse before we arrange door-to-door delivery to your address.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Good to Know</span>
+      <h2>Frequently Asked <em>Questions</em></h2>
+      <p>Quick answers to the questions we hear most from new clients.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span class="q-left"><span class="sign"></span>What's the difference between the Full Sourcing Plan and the Supplier Management Plan?</span><span class="chev">›</span></summary>
+        <div class="answer">
+          <p>The Full Sourcing Plan means you buy through our own supplier network. We stand behind the quality and will replace or compensate your order if anything goes wrong.</p>
+          <p>With the Supplier Management Plan, you work with suppliers you already have. We step in to negotiate and help resolve any quality issues, but the financial risk stays with you or your supplier.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Can I use both plans at the same time?</span><span class="chev">›</span></summary>
+        <div class="answer">
+          <p>Yes. If you're sourcing several products, you can place orders under both plans — use Supplier Management for items from your own factories and Full Sourcing for products we find for you. Each order simply follows its own plan's terms.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>How are fees calculated for low-value or mixed orders?</span><span class="chev">›</span></summary>
+        <div class="answer">
+          <p>The Supplier Management Plan carries a $100 minimum service fee.</p>
+          <p>For both plans, each product in a mixed order should meet the $1,000 minimum order threshold. We calculate this as an average across all items — if the total divided by the number of products reaches $1,000, no extra handling fee applies. If too many low-value items drag the average below that mark, a $25 handling fee is charged on each product under the minimum.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Will you share supplier details from the Full Sourcing Plan?</span><span class="chev">›</span></summary>
+        <div class="answer">
+          <p>In most cases we keep supplier information confidential. That said, we're glad to help arrange on-site factory inspections so you can see the production for yourself.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>How do you carry out quality inspections?</span><span class="chev">›</span></summary>
+        <div class="answer">
+          <p>By default, every shipment gets a free inspection against AQL 2.5 standards — including goods the factory has reworked after a previous quality issue.</p>
+          <p>Need a higher inspection ratio or a one-by-one check? We can arrange that too; this service is quoted separately based on your requirements.</p>
+        </div>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -490,7 +507,17 @@
       <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
     </div>
     <div>
-      <h4>Services</h4>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Sourcing Tutorial</a></li>
+        <li><a href="resources.html#topics">Blogs</a></li>
+        <li><a href="service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
       <ul>
         <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
         <li><a href="service.html#dropshipping">Dropshipping</a></li>
@@ -499,12 +526,13 @@
       </ul>
     </div>
     <div>
-      <h4>Company</h4>
+      <h4>Solutions</h4>
       <ul>
-        <li><a href="service.html#pricing">Pricing Plans</a></li>
-        <li><a href="index.html#products">Products We Source</a></li>
-        <li><a href="index.html#process">How It Works</a></li>
-        <li><a href="index.html#contact">Contact Us</a></li>
+        <li><a href="private-label.html">Private Label</a></li>
+        <li><a href="product-development.html">Product Development</a></li>
+        <li><a href="shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="quality-control.html">Quality Control</a></li>
       </ul>
     </div>
     <div>

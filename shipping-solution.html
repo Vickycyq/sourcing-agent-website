@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shipping Solutions — Fulfill Lab | Fast &amp; Secure Global Shipping</title>
+<meta name="description" content="Flexible global shipping from China for any business: international courier, sea, air and rail freight, ship-to-port or door-to-door, Amazon FBA delivery and cargo consolidation.">
+<meta name="keywords" content="shipping from china, china freight forwarder, international courier, sea freight, air freight, rail freight, door to door shipping, cargo consolidation, amazon fba shipping">
+<link rel="canonical" href="https://fulfill-lab.cn/shipping-solution">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shipping Solutions — Fulfill Lab | Fast &amp; Secure Global Shipping">
+<meta property="og:description" content="Flexible global shipping for any business — courier, sea, air and rail, to a port or straight to your door.">
+<meta property="og:url" content="https://fulfill-lab.cn/shipping-solution">
+<meta property="og:image" content="https://fulfill-lab.cn/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Global Shipping Solutions",
+  "provider": {
+    "@type": "Organization",
+    "name": "Fulfill Lab",
+    "email": "business@fulfill-lab.cn",
+    "telephone": "+8614704978931",
+    "address": {"@type": "PostalAddress", "addressLocality": "Shenzhen", "addressCountry": "CN"}
+  },
+  "url": "https://fulfill-lab.cn/shipping-solution",
+  "areaServed": "Worldwide"
+}
+</script>
+<style>
+  :root{
+    --bg:#3d3d40; --bg-2:#343437; --bg-3:#2e2e31; --card:#454548;
+    --orange:#f26a21; --orange-2:#ff8a3c; --orange-dark:#d15415;
+    --text:#ffffff; --muted:#c9c9cc; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,"PingFang SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+  img{max-width:100%;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px;}
+  svg.licon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:1em;height:1em;display:block;}
+
+  /* ===== NAV ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(46,46,49,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
+  nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
+  nav a:hover,nav a.active{color:var(--orange-2);}
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;}
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:250px;list-style:none;padding:10px;margin:0;background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:200;}
+  nav .has-drop:hover > .dropdown,nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{display:block;padding:10px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;}
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(242,106,33,.35);transition:transform .15s,box-shadow .15s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,106,33,.45);}
+  .btn.white{background:#fff;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .hamburger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== SECTIONS ===== */
+  section{padding:84px 0;}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 48px;}
+  .sec-head .pill{display:inline-block;background:rgba(242,106,33,.15);color:var(--orange-2);border:1px solid rgba(242,106,33,.4);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:16px;}
+  .sec-head h2{font-size:38px;font-weight:900;line-height:1.2;margin-bottom:14px;}
+  .sec-head h2 em{font-style:normal;color:var(--orange-2);}
+  .sec-head p{color:var(--muted);font-size:16px;}
+
+  /* page hero */
+  .page-hero{position:relative;background:radial-gradient(ellipse 60% 70% at 80% 20%,rgba(242,106,33,.2),transparent 60%),var(--bg);padding:70px 0 30px;text-align:center;}
+  .page-hero .tag{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:20px;}
+  .page-hero h1{font-size:52px;font-weight:900;line-height:1.14;text-transform:uppercase;margin-bottom:14px;}
+  .page-hero h1 em{font-style:normal;color:var(--orange-2);}
+  .page-hero p{color:var(--muted);font-size:17px;max-width:720px;margin:0 auto;}
+
+  /* plan cards */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:38px;}
+  .plan{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:30px 28px;position:relative;overflow:hidden;}
+  .plan.featured{border-color:rgba(242,106,33,.7);box-shadow:0 16px 40px rgba(242,106,33,.14);}
+  .plan .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:0 0 0 12px;}
+  .plan h3{font-size:23px;font-weight:900;margin-bottom:6px;}
+  .plan .sub{color:var(--orange-2);font-size:14px;font-weight:700;margin-bottom:18px;}
+  .plan .price{font-size:42px;font-weight:900;color:#fff;line-height:1;}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:600;}
+  .plan > p{color:var(--muted);font-size:14px;margin:14px 0 18px;}
+  .plan ul{list-style:none;}
+  .plan ul li{position:relative;padding-left:26px;margin-bottom:9px;color:var(--muted);font-size:14px;}
+  .plan ul li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .plan ul li::after{content:"";position:absolute;left:4px;top:10px;width:5px;height:8px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* comparison table */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3);}
+  table.compare{width:100%;min-width:660px;border-collapse:collapse;}
+  table.compare th,table.compare td{padding:17px 20px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;}
+  table.compare th:first-child,table.compare td:first-child{text-align:left;font-weight:700;color:#fff;}
+  table.compare thead th{background:rgba(242,106,33,.13);font-size:16px;font-weight:900;}
+  table.compare thead th:first-child{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:1px;}
+  table.compare thead th:nth-child(2){color:var(--orange-2);}
+  table.compare tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.compare tbody tr:last-child td{border-bottom:none;}
+  .tick,.cross{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:15px;font-weight:900;}
+  .tick{background:rgba(242,106,33,.16);color:var(--orange-2);border:1.5px solid rgba(242,106,33,.5);}
+  .cross{background:rgba(255,255,255,.05);color:#77777d;border:1.5px solid rgba(255,255,255,.12);}
+  .table-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+
+  /* service rows */
+  .services-alt{background:var(--bg-2);}
+  .svc-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;
+    background:var(--card);border:1px solid rgba(255,255,255,.13);border-radius:20px;
+    padding:34px;margin-bottom:28px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .svc-row:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+  .svc-row:last-child{margin-bottom:0;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .svc-visual{
+    border-radius:16px;aspect-ratio:16/10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 40% 30%,#515157,#3a3a3e 70%);
+    border:1px solid rgba(242,106,33,.28);
+  }
+  .svc-visual svg{width:86%;height:86%;}
+  .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
+  .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
+  .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+  .svc-body ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;}
+  .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
+  .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
+
+  /* strip */
+  .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
+  .strip h2{font-size:32px;font-weight:900;text-transform:uppercase;margin-bottom:10px;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .strip p{color:rgba(255,255,255,.92);font-size:16px;margin-bottom:26px;}
+  .strip .btn.white{padding:16px 40px;font-size:17px;}
+
+  /* footer */
+  footer{background:var(--bg-3);padding:60px 0 0;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
+  .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
+  .foot-grid ul{list-style:none;}
+  .foot-grid ul li{margin-bottom:10px;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
+  .foot-grid a:hover{color:var(--orange-2);}
+  .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
+
+  @media(max-width:1024px){
+    nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
+    .page-hero h1{font-size:42px;}
+    .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
+  }
+  @media(max-width:768px){
+    nav > ul{display:none;}
+    .hamburger{display:block;}
+    nav .has-drop::after{display:none;}
+    nav .dropdown{position:static;min-width:0;opacity:1;visibility:visible;transform:none;background:transparent;border:none;box-shadow:none;padding:4px 0 6px 14px;margin:0;}
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
+    .page-hero h1{font-size:32px;}
+    .plans,.svc-row{grid-template-columns:1fr;}
+    .svc-row.reverse .svc-visual{order:0;}
+    .svc-body ul{grid-template-columns:1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
+    .sec-head h2{font-size:28px;}
+  }
+
+
+  /* ===== FEATURE GRID ===== */
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .feature{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:24px 18px;text-align:center;transition:transform .2s,border-color .2s;}
+  .feature:hover{transform:translateY(-4px);border-color:var(--orange);}
+  .feature .ico{width:50px;height:50px;border-radius:12px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;color:var(--orange-2);font-size:24px;background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);}
+  .feature h3{font-size:15px;font-weight:800;margin-bottom:7px;}
+  .feature p{color:var(--muted);font-size:13px;}
+  @media(max-width:1024px){.features{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:768px){.features{grid-template-columns:1fr;}}
+
+  /* ===== SHIPPING METHODS ===== */
+  .ship-head{text-align:center;max-width:820px;margin:0 auto 38px;}
+  .ship-head .pill{margin-bottom:14px;}
+  .ship-head h2{font-size:34px;font-weight:900;line-height:1.2;margin-bottom:12px;}
+  .ship-head h2 em{font-style:normal;color:var(--orange-2);}
+  .ship-head p{color:var(--muted);font-size:15.5px;line-height:1.75;}
+  .center-cta{text-align:center;margin-top:32px;}
+  .center-cta .btn{padding:14px 34px;}
+
+  .ship-split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+  .ship-copy > p{color:var(--muted);font-size:15px;line-height:1.75;margin-bottom:22px;}
+  .ship-copy h3{font-size:21px;font-weight:900;margin-bottom:12px;}
+  .benefit-list{list-style:none;display:grid;gap:20px;}
+  .benefit-list li{display:grid;grid-template-columns:24px 1fr;gap:13px;align-items:start;}
+  .benefit-list .bcheck{width:24px;height:24px;flex:none;border-radius:50%;background:rgba(242,106,33,.16);border:1.5px solid var(--orange-2);color:var(--orange-2);display:flex;align-items:center;justify-content:center;}
+  .benefit-list .bcheck svg{width:14px;height:14px;}
+  .benefit-list b{display:block;color:#fff;font-size:15.5px;font-weight:800;margin-bottom:3px;}
+  .benefit-list span{color:var(--muted);font-size:14px;line-height:1.65;}
+
+  /* photo placeholders — replace .img-ph with a real <img> later */
+  .svc-visual > img{width:100%;height:100%;object-fit:cover;display:block;}
+  .svc-visual.img-ph{background:rgba(255,255,255,.02);border:1.5px dashed rgba(242,106,33,.5);}
+  .svc-visual.fit-contain{background:#fff;border-color:rgba(255,255,255,.14);padding:22px;}
+  .svc-visual.fit-contain > img{object-fit:contain;}
+  .img-ph .ph-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;height:100%;text-align:center;padding:22px;}
+  .img-ph .ph-inner svg{width:46px;height:46px;color:var(--orange-2);flex:none;}
+  .img-ph .ph-inner span{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--orange-2);}
+  .img-ph .ph-inner small{font-size:12px;color:var(--muted);line-height:1.5;max-width:280px;}
+
+  .method-row{display:grid;grid-template-columns:340px 1fr;gap:38px;align-items:center;margin-bottom:30px;}
+  .method-row:last-child{margin-bottom:0;}
+  .method-row h3{font-size:22px;font-weight:900;color:var(--orange-2);margin-bottom:10px;}
+  .method-row p{color:var(--muted);font-size:15px;line-height:1.75;}
+
+  .door-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+  .door-card{background:rgba(255,255,255,.015);border:1px solid rgba(242,106,33,.35);border-radius:14px;padding:38px 32px;text-align:center;transition:transform .2s,border-color .2s;}
+  .door-card:hover{transform:translateY(-4px);border-color:var(--orange-2);}
+  .door-card .ico{width:56px;height:56px;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;color:var(--orange-2);}
+  .door-card .ico svg{width:44px;height:44px;}
+  .door-card h3{color:var(--orange-2);font-size:20px;font-weight:900;margin-bottom:12px;}
+  .door-card p{color:var(--muted);font-size:14.5px;line-height:1.75;}
+
+  @media(max-width:1024px){
+    .ship-split{gap:30px;}
+    .method-row{grid-template-columns:280px 1fr;gap:28px;}
+  }
+  @media(max-width:768px){
+    .ship-split,.method-row,.door-grid{grid-template-columns:1fr;}
+    .ship-head h2{font-size:27px;}
+    .method-row{gap:18px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html#top">Home</a></li>
+        <li class="has-drop">
+          <a href="service.html">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+            <li><a href="service.html#dropshipping">Dropshipping</a></li>
+            <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+            <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="index.html#full-services" class="active">Solutions <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="private-label.html">Private Label</a></li><li><a href="product-development.html">Product Development</a></li><li><a href="shipping-solution.html" class="active">Shipping Solution</a></li><li><a href="ecommerce-service.html">Ecommerce Service</a></li><li><a href="quality-control.html">Quality Control</a></li>
+          </ul>
+        </li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#benefits">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#quote" class="btn">Get A Free Quote</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger">☰</button>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="tag"><svg class="licon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>SHIPPING SOLUTION</span>
+    <h1>Fast and Secure <em>Global Shipping</em></h1>
+    <p>Flexible shipping solutions for any business. From a single parcel to a full container — by courier, sea, air or rail, to a port or straight to your door.</p>
+  </div>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview" style="padding-top:40px;">
+  <div class="container">
+    <div class="sec-head"><span class="pill">Why Ship With Us</span><h2>One Partner, <em>Every Route</em></h2><p>Whatever you sell and however you ship — one team matches the method to your volume, budget and deadline.</p></div>
+    <div class="features">
+      <div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h3>Any Order Size</h3><p>From a single sample to a full container — no order is too small or too large.</p></div>
+      <div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M22 2l-7 20-4-9-9-4z"/><path d="M22 2L11 13"/></svg></div><h3>Every Mode Covered</h3><p>Courier, sea, air and rail — we pick the right speed-to-cost balance.</p></div>
+      <div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Port or Door</h3><p>Use your own forwarder, or let us handle delivery to your address.</p></div>
+      <div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div><h3>Clear Paperwork</h3><p>Customs, duties and tracking documents handled in one place.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 · INTERNATIONAL COURIER ================= -->
+<section id="international-courier" class="services-alt">
+  <div class="container">
+    <div class="ship-head">
+      <span class="pill">01 / Small Shipments</span>
+      <h2>International <em>Courier</em></h2>
+      <p>For shipments under 500 kg, express carriers deliver straight to your door in 3–5 days across most countries.</p>
+    </div>
+    <div class="ship-split">
+      <div class="svc-visual fit-contain"><img src="images/shipping-courier.jpg" alt="DHL, FedEx and UPS express courier services" loading="lazy"></div>
+      <div class="ship-copy">
+        <h3>Three reasons it works</h3>
+        <ul class="benefit-list">
+          <li><span class="bcheck"><svg class="licon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span><div><b>Better Rates</b><span>Volume discounts from major carriers keep your shipping costs low.</span></div></li>
+          <li><span class="bcheck"><svg class="licon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span><div><b>Restricted Goods</b><span>Batteries, liquids and powders shipped safely with the right paperwork.</span></div></li>
+          <li><span class="bcheck"><svg class="licon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span><div><b>Claims Support</b><span>If a parcel goes missing, we work with carriers and suppliers to recover your costs.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="center-cta"><a class="btn" href="index.html#quote">Request A Quote</a></div>
+  </div>
+</section>
+
+<!-- ================= 02 · SHIP TO PORT ================= -->
+<section id="ship-to-port">
+  <div class="container">
+    <div class="ship-head">
+      <span class="pill">02 / Your Own Forwarder</span>
+      <h2>Ship <em>to Port</em></h2>
+      <p>Already have a freight forwarder? We deliver your goods to any sea, air or rail port you name.</p>
+    </div>
+
+    <div class="method-row">
+      <div class="svc-visual"><img src="images/shipping-sea-freight.jpg" alt="Container ship carrying export containers at sea" loading="lazy"></div>
+      <div>
+        <h3>Sea Freight</h3>
+        <p>Slow but cheapest: 15–40 days from China to your port. We choose LCL or FCL to match your volume.</p>
+      </div>
+    </div>
+
+    <div class="method-row">
+      <div class="svc-visual"><img src="images/shipping-air-freight.jpg" alt="Aircraft and containers prepared for air freight" loading="lazy"></div>
+      <div>
+        <h3>Air Freight</h3>
+        <p>The fastest option, reaching your destination airport in 2–5 days. Above 500 kg, it costs less than express courier.</p>
+      </div>
+    </div>
+
+    <div class="method-row">
+      <div class="svc-visual"><img src="images/shipping-rail-freight.jpg" alt="Container train alongside a container ship at port" loading="lazy"></div>
+      <div>
+        <h3>Railway Freight</h3>
+        <p>FCL and LCL to countries along the New Eurasian Land Bridge: roughly half the time of sea freight, far cheaper than air.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 · SHIP TO DOOR ================= -->
+<section id="ship-to-door" class="services-alt">
+  <div class="container">
+    <div class="ship-head">
+      <span class="pill">03 / End-to-End</span>
+      <h2>Ship <em>to Door</em></h2>
+      <p>Door-to-door logistics for most countries, export and import taxes included. We ship by sea, air or rail, handle customs, and finish with truck or courier delivery — to your warehouse, an Amazon FBA center or any third-party address.</p>
+    </div>
+    <div class="door-grid">
+      <div class="door-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h3>Local Truck Delivery</h3>
+        <p>The standard last mile for sea freight over 3 CBM. Low rates, typically 3–10 days depending on the schedule.</p>
+      </div>
+      <div class="door-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/><path d="M1 11h3M2 14h3"/></svg></div>
+        <h3>Local Express Delivery</h3>
+        <p>Fast sea line-haul plus domestic express: about 30% quicker than truck delivery and up to 70% cheaper than air or courier. Minimum 50 kg.</p>
+      </div>
+    </div>
+    <div class="center-cta"><a class="btn" href="index.html#quote">Ship Now</a></div>
+  </div>
+</section>
+
+<!-- ================= 04 · CARGO CONSOLIDATION ================= -->
+<section id="cargo-consolidation">
+  <div class="container">
+    <div class="ship-head">
+      <span class="pill">04 / Multiple Suppliers</span>
+      <h2>Cargo <em>Consolidation</em></h2>
+    </div>
+    <div class="ship-split">
+      <div class="svc-visual"><img src="images/shipping-consolidation.jpg" alt="Cartons from multiple suppliers loaded into one container" loading="lazy"></div>
+      <div class="ship-copy">
+        <p>We collect goods from suppliers across different cities in China and pack them into one container, so you pay less per unit and manage fewer shipments.</p>
+        <p>On our sourcing plans, warehousing and consolidation are free for 1–2 months.</p>
+      </div>
+    </div>
+    <div class="center-cta"><a class="btn" href="index.html#quote">Get Shipping Advice</a></div>
+  </div>
+</section>
+
+<!-- ================= HOW ================= -->
+<section class="how" id="how-it-works">
+  <div class="container">
+    <div class="sec-head"><span class="pill">How It Works</span><h2>A Clear Process, <em>Start to Finish</em></h2><p>The same simple flow whether you ship one parcel or a full container.</p></div>
+    <div class="steps4">
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h4><span>Step 1:</span> Share Your Shipment</h4>
+        <p>Tell us the goods, volume and destination.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h4><span>Step 2:</span> Pick a Route</h4>
+        <p>We compare courier, sea, air and rail costs.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <h4><span>Step 3:</span> We Handle the Rest</h4>
+        <p>Consolidation, paperwork and customs clearance.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h4><span>Step 4:</span> Delivered & Tracked</h4>
+        <p>To a port or your door, with updates throughout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-head"><span class="pill">Good to Know</span><h2>Frequently Asked <em>Questions</em></h2><p>Quick answers on choosing and combining shipping options.</p></div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span class="q-left"><span class="sign"></span>Which shipping method should I choose?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>It depends on weight, budget and deadline. Under 500 kg, express courier is usually fastest; larger or less urgent orders go by sea, rail or air. Tell us your shipment and we will quote the best-fit options.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Can I use my own freight forwarder?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. With our ship-to-port service, we deliver your goods to any sea, air or rail port you designate and hand over to your forwarder.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Do you deliver to Amazon FBA or third-party warehouses?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. Our door-to-door service covers private warehouses, Amazon fulfillment centers and other third-party addresses, including customs and final-mile delivery.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Can you ship batteries, liquids or powders?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. Our express network handles restricted goods with the right documentation and packaging. Tell us what is in the shipment when you request a quote.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Are duties and taxes included?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Our door-to-door service includes export and import taxes, so you get one landed cost. If you prefer to handle duties yourself, we can ship on DDU terms instead.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Can you combine goods from different suppliers?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. We collect goods from suppliers in different cities and consolidate them into one container. On our sourcing plans, warehousing and consolidation are free for 1–2 months.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <h2>Ready to Ship Smarter?</h2>
+  <p>Tell us your destination, volume and timeline — get a tailored shipping quote within 24 hours.</p>
+  <a class="btn white" href="index.html#quote">Get A Free Quote Now</a>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+      <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
+    </div>
+    <div>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Sourcing Tutorial</a></li>
+        <li><a href="resources.html#topics">Blogs</a></li>
+        <li><a href="service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <ul>
+        <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="private-label.html">Private Label</a></li>
+        <li><a href="product-development.html">Product Development</a></li>
+        <li><a href="shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="quality-control.html">Quality Control</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:patrick@fulfill-lab.cn">📧 patrick@fulfill-lab.cn</a></li>
+        <li><a href="mailto:business@fulfill-lab.cn">📧 business@fulfill-lab.cn</a></li>
+        <li><a href="https://wa.me/8614704978931">💬 WhatsApp: +86 147 0497 8931</a></li>
+        <li><a href="#">📍 Shenzhen, China</a></li>
+        <li><a href="#">🕘 Mon–Sat, 9:00–19:00 (GMT+8)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Fulfill Lab. All rights reserved. Your reliable China sourcing partner.</div>
+</footer>
+
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click',function(){
+    var ul=document.querySelector('nav ul');
+    if(ul.style.display==='flex'){ul.style.display='none';}
+    else{ul.style.display='flex';ul.style.flexDirection='column';ul.style.position='absolute';ul.style.top='72px';ul.style.right='24px';ul.style.background='#2e2e31';ul.style.padding='20px';ul.style.borderRadius='12px';ul.style.boxShadow='0 10px 30px rgba(0,0,0,.5)';}
+  });
+</script>
+
+</body>
+</html>

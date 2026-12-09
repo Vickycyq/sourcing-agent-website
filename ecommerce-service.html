@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecommerce Service — Multi-Marketplace Sourcing &amp; Prep | Fulfill Lab</title>
+<meta name="description" content="One China-based partner for Amazon FBA, Walmart WFS, Temu, TikTok Shop, Coupang, SHEIN, eBay, Etsy and Shopify DTC — sourcing, QC, platform-specific prep, warehousing and shipping.">
+<meta name="keywords" content="ecommerce service china, multi-marketplace prep, amazon fba prep china, walmart wfs prep, temu prep, tiktok shop fulfillment, coupang prep, shein supplier prep">
+<link rel="canonical" href="https://fulfill-lab.cn/ecommerce-service.html">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ecommerce Service — Multi-Marketplace Sourcing &amp; Prep | Fulfill Lab">
+<meta property="og:description" content="Sourcing, inspection, platform-compliant prep, China warehousing and shipping for nine marketplaces — from one partner.">
+<meta property="og:url" content="https://fulfill-lab.cn/ecommerce-service.html">
+<meta property="og:image" content="https://fulfill-lab.cn/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Multi-Marketplace Sourcing & Prep Service",
+  "serviceType": "Ecommerce sourcing, platform-compliant prep and fulfillment",
+  "provider": {
+    "@type": "Organization",
+    "name": "Fulfill Lab",
+    "email": "business@fulfill-lab.cn",
+    "telephone": "+8614704978931",
+    "address": {"@type": "PostalAddress", "addressLocality": "Shenzhen", "addressCountry": "CN"}
+  },
+  "url": "https://fulfill-lab.cn/ecommerce-service.html",
+  "areaServed": "Worldwide"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Can you prep the same goods for multiple platforms at the same time?","acceptedAnswer":{"@type":"Answer","text":"Yes. We split inventory and apply the correct labeling and packaging each channel requires, so one batch can feed several marketplaces."}},
+    {"@type":"Question","name":"What if the platform rejects my shipment?","acceptedAnswer":{"@type":"Answer","text":"We check compliance before dispatch. For higher-risk channels you can add an extra pre-shipment audit."}},
+    {"@type":"Question","name":"How long does prep take?","acceptedAnswer":{"@type":"Answer","text":"It depends on volume. Typical turnaround is 1–3 working days after goods arrive at our warehouse."}},
+    {"@type":"Question","name":"Do you handle direct-to-consumer orders for Shopify?","acceptedAnswer":{"@type":"Answer","text":"Yes. We support one-piece dropshipping from our China warehouse."}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#3d3d40; --bg-2:#343437; --bg-3:#2e2e31; --card:#454548;
+    --orange:#f26a21; --orange-2:#ff8a3c; --orange-dark:#d15415;
+    --text:#ffffff; --muted:#c9c9cc; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,"PingFang SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+  img{max-width:100%;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px;}
+  svg.licon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:1em;height:1em;display:block;}
+
+  /* ===== NAV ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(46,46,49,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
+  nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
+  nav a:hover,nav a.active{color:var(--orange-2);}
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;}
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:250px;list-style:none;padding:10px;margin:0;background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:200;}
+  nav .has-drop:hover > .dropdown,nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{display:block;padding:10px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;}
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(242,106,33,.35);transition:transform .15s,box-shadow .15s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,106,33,.45);}
+  .btn.white{background:#fff;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .hamburger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== SECTIONS ===== */
+  section{padding:84px 0;}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 48px;}
+  .sec-head .pill{display:inline-block;background:rgba(242,106,33,.15);color:var(--orange-2);border:1px solid rgba(242,106,33,.4);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:16px;}
+  .sec-head h2{font-size:38px;font-weight:900;line-height:1.2;margin-bottom:14px;}
+  .sec-head h2 em{font-style:normal;color:var(--orange-2);}
+  .sec-head p{color:var(--muted);font-size:16px;}
+
+  /* page hero */
+  .page-hero{position:relative;background:radial-gradient(ellipse 60% 70% at 80% 20%,rgba(242,106,33,.2),transparent 60%),var(--bg);padding:70px 0 30px;text-align:center;}
+  .page-hero .tag{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:20px;}
+  .page-hero h1{font-size:52px;font-weight:900;line-height:1.14;text-transform:uppercase;margin-bottom:14px;}
+  .page-hero h1 em{font-style:normal;color:var(--orange-2);}
+  .page-hero p{color:var(--muted);font-size:17px;max-width:720px;margin:0 auto;}
+
+  /* plan cards */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:38px;}
+  .plan{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:30px 28px;position:relative;overflow:hidden;}
+  .plan.featured{border-color:rgba(242,106,33,.7);box-shadow:0 16px 40px rgba(242,106,33,.14);}
+  .plan .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:0 0 0 12px;}
+  .plan h3{font-size:23px;font-weight:900;margin-bottom:6px;}
+  .plan .sub{color:var(--orange-2);font-size:14px;font-weight:700;margin-bottom:18px;}
+  .plan .price{font-size:42px;font-weight:900;color:#fff;line-height:1;}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:600;}
+  .plan > p{color:var(--muted);font-size:14px;margin:14px 0 18px;}
+  .plan ul{list-style:none;}
+  .plan ul li{position:relative;padding-left:26px;margin-bottom:9px;color:var(--muted);font-size:14px;}
+  .plan ul li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .plan ul li::after{content:"";position:absolute;left:4px;top:10px;width:5px;height:8px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* comparison table */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3);}
+  table.compare{width:100%;min-width:660px;border-collapse:collapse;}
+  table.compare th,table.compare td{padding:17px 20px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;}
+  table.compare th:first-child,table.compare td:first-child{text-align:left;font-weight:700;color:#fff;}
+  table.compare thead th{background:rgba(242,106,33,.13);font-size:16px;font-weight:900;}
+  table.compare thead th:first-child{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:1px;}
+  table.compare thead th:nth-child(2){color:var(--orange-2);}
+  table.compare tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.compare tbody tr:last-child td{border-bottom:none;}
+  .tick,.cross{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:15px;font-weight:900;}
+  .tick{background:rgba(242,106,33,.16);color:var(--orange-2);border:1.5px solid rgba(242,106,33,.5);}
+  .cross{background:rgba(255,255,255,.05);color:#77777d;border:1.5px solid rgba(255,255,255,.12);}
+  .table-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+
+  /* service rows */
+  .services-alt{background:var(--bg-2);}
+  .svc-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;
+    background:var(--card);border:1px solid rgba(255,255,255,.13);border-radius:20px;
+    padding:34px;margin-bottom:28px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .svc-row:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+  .svc-row:last-child{margin-bottom:0;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .svc-visual{
+    border-radius:16px;aspect-ratio:16/10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 40% 30%,#515157,#3a3a3e 70%);
+    border:1px solid rgba(242,106,33,.28);
+  }
+  .svc-visual svg{width:86%;height:86%;}
+  .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
+  .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
+  .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+  .svc-body ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;}
+  .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
+  .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
+
+  /* strip */
+  .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
+  .strip h2{font-size:32px;font-weight:900;text-transform:uppercase;margin-bottom:10px;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .strip p{color:rgba(255,255,255,.92);font-size:16px;margin-bottom:26px;}
+  .strip .btn.white{padding:16px 40px;font-size:17px;}
+
+  /* footer */
+  footer{background:var(--bg-3);padding:60px 0 0;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
+  .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
+  .foot-grid ul{list-style:none;}
+  .foot-grid ul li{margin-bottom:10px;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
+  .foot-grid a:hover{color:var(--orange-2);}
+  .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
+
+  @media(max-width:1024px){
+    nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
+    .page-hero h1{font-size:42px;}
+    .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
+  }
+  @media(max-width:768px){
+    nav > ul{display:none;}
+    .hamburger{display:block;}
+    nav .has-drop::after{display:none;}
+    nav .dropdown{position:static;min-width:0;opacity:1;visibility:visible;transform:none;background:transparent;border:none;box-shadow:none;padding:4px 0 6px 14px;margin:0;}
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
+    .page-hero h1{font-size:32px;}
+    .plans,.svc-row{grid-template-columns:1fr;}
+    .svc-row.reverse .svc-visual{order:0;}
+    .svc-body ul{grid-template-columns:1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
+    .sec-head h2{font-size:28px;}
+  }
+
+
+  /* ===== FEATURE GRID ===== */
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .feature{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:24px 18px;text-align:center;transition:transform .2s,border-color .2s;}
+  .feature:hover{transform:translateY(-4px);border-color:var(--orange);}
+  .feature .ico{width:50px;height:50px;border-radius:12px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;color:var(--orange-2);font-size:24px;background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);}
+  .feature h3{font-size:15px;font-weight:800;margin-bottom:7px;}
+  .feature p{color:var(--muted);font-size:13px;}
+  @media(max-width:1024px){.features{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:768px){.features{grid-template-columns:1fr;}}
+
+  /* ===== ECOMMERCE PAGE ===== */
+  .page-hero.has-actions{padding-bottom:70px;}
+  .hero-actions{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff;box-shadow:none;}
+  .btn.ghost:hover{background:rgba(255,255,255,.08);border-color:var(--orange-2);color:var(--orange-2);box-shadow:none;}
+
+  .mkt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .mkt-card{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:24px 20px;transition:transform .2s,border-color .2s,box-shadow .2s;}
+  .mkt-card:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.6);box-shadow:0 16px 36px rgba(0,0,0,.3);}
+  .mkt-card .m-ico{width:46px;height:46px;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;color:var(--orange-2);font-size:22px;background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.38);}
+  .mkt-card h3{font-size:15.5px;font-weight:800;margin-bottom:7px;color:#fff;line-height:1.35;}
+  .mkt-card p{color:var(--muted);font-size:13px;line-height:1.65;}
+
+  .mod-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;}
+  .mod-card{grid-column:span 2;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:28px 24px;transition:transform .2s,border-color .2s;}
+  .mod-card:nth-child(4){grid-column:2/4;}
+  .mod-card:nth-child(5){grid-column:4/6;}
+  .mod-card:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);}
+  .mod-card .num{font-size:12px;font-weight:800;color:var(--orange-2);letter-spacing:1.6px;margin-bottom:10px;}
+  .mod-card h3{font-size:17.5px;font-weight:800;margin-bottom:10px;color:#fff;line-height:1.35;}
+  .mod-card p{color:var(--muted);font-size:13.5px;line-height:1.7;}
+
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .why-card{background:linear-gradient(160deg,rgba(242,106,33,.13),rgba(242,106,33,.03));border:1px solid rgba(242,106,33,.32);border-radius:16px;padding:28px 24px;display:flex;gap:16px;}
+  .why-card .w-ico{flex-shrink:0;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--orange-2);font-size:20px;background:rgba(242,106,33,.15);border:1.5px solid rgba(242,106,33,.5);}
+  .why-card h3{font-size:16px;font-weight:800;margin-bottom:7px;color:#fff;}
+  .why-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  table.ptable{width:100%;min-width:560px;border-collapse:collapse;}
+  table.ptable th{background:rgba(242,106,33,.13);color:#fff;text-align:left;padding:15px 20px;font-size:13.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.1);}
+  table.ptable td{padding:15px 20px;border-bottom:1px solid rgba(255,255,255,.07);font-size:14.5px;color:var(--muted);vertical-align:top;}
+  table.ptable td:first-child{color:#fff;font-weight:700;width:42%;}
+  table.ptable tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.ptable tbody tr:last-child td{border-bottom:none;}
+
+  @media(max-width:1024px){
+    .mkt-grid{grid-template-columns:repeat(2,1fr);}
+    .mod-grid{grid-template-columns:repeat(2,1fr);}
+    .mod-grid .mod-card{grid-column:auto;}
+    .why-grid{grid-template-columns:1fr;}
+  }
+  @media(max-width:768px){
+    .mkt-grid,.mod-grid{grid-template-columns:1fr;}
+    .hero-actions{flex-direction:column;align-items:stretch;}
+    .hero-actions .btn{width:100%;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html#top">Home</a></li>
+        <li class="has-drop">
+          <a href="service.html">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+            <li><a href="service.html#dropshipping">Dropshipping</a></li>
+            <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+            <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="index.html#full-services" class="active">Solutions <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="private-label.html">Private Label</a></li><li><a href="product-development.html">Product Development</a></li><li><a href="shipping-solution.html">Shipping Solution</a></li><li><a href="ecommerce-service.html" class="active">Ecommerce Service</a></li><li><a href="quality-control.html">Quality Control</a></li>
+          </ul>
+        </li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#benefits">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#quote" class="btn">Get A Free Quote</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger">☰</button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="page-hero has-actions">
+  <div class="container">
+    <span class="tag"><svg class="licon" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>ECOMMERCE SERVICE</span>
+    <h1>Multi-Marketplace <em>Sourcing &amp; Prep Service</em></h1>
+    <p>One China-based partner for Amazon, Walmart WFS, Temu, TikTok Shop, Coupang, SHEIN, eBay, Etsy &amp; Shopify DTC. We source, inspect, prep per platform rules, store and ship to your target warehouses or direct to customers.</p>
+    <div class="hero-actions">
+      <a class="btn" href="index.html#quote">Request a Quote</a>
+      <a class="btn ghost" href="index.html#contact">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARKETPLACES ================= -->
+<section id="marketplaces" style="padding-top:56px;">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Marketplaces We Support</span>
+      <h2>One Partner, <em>Every Channel</em></h2>
+      <p>Same inventory can be split and prepared for multiple channels at once.</p>
+    </div>
+    <div class="mkt-grid">
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div>
+        <h3>Amazon FBA / FBM</h3>
+        <p>FNSKU labeling, kitting, QC, prep and FBA inbound.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div>
+        <h3>Walmart WFS</h3>
+        <p>GTIN labeling, suffocation warnings and inbound compliance checks.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M3 5v14M7 5v14M11 5v9M15 5v14M19 5v9"/></svg></div>
+        <h3>Temu</h3>
+        <p>SKC labeling, removal of unauthorized logos and text, warehouse requirements met.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>TikTok Shop Global</h3>
+        <p>Cross-border warehouse prep, SKU tagging and bundling.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></div>
+        <h3>Coupang (Korea)</h3>
+        <p>Korean origin and compliance labels, packaging to local standard.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h3>SHEIN Cross-border</h3>
+        <p>Supplier labeling, sorting and handover to the SHEIN warehouse.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+        <h3>eBay / Etsy</h3>
+        <p>Small-batch prep, custom packaging and FBM fulfillment.</p>
+      </div>
+      <div class="mkt-card">
+        <div class="m-ico"><svg class="licon" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+        <h3>Shopify &amp; DTC</h3>
+        <p>China warehouse dropshipping, branded packing and insert cards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CORE SERVICES ================= -->
+<section id="services" class="services-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Our Core Services</span>
+      <h2>Five Services, <em>One Workflow</em></h2>
+      <p>Every channel runs on the same engine — sourcing, inspection, prep, storage and shipping under one roof.</p>
+    </div>
+    <div class="mod-grid">
+      <div class="mod-card">
+        <div class="num">01</div>
+        <h3>Sourcing &amp; Supplier Management</h3>
+        <p>Source from China factories, negotiate pricing, follow up production, and handle sample development and private label customization.</p>
+      </div>
+      <div class="mod-card">
+        <div class="num">02</div>
+        <h3>Item-by-Item QC</h3>
+        <p>Visual and function inspection. We catch defects, wrong printing and non-compliant marks before shipment.</p>
+      </div>
+      <div class="mod-card">
+        <div class="num">03</div>
+        <h3>Platform-Compliant Prep &amp; Labeling</h3>
+        <p>Print and apply marketplace-specific labels, polybag with required warnings, bundle and kit, and cover old barcodes.</p>
+      </div>
+      <div class="mod-card">
+        <div class="num">04</div>
+        <h3>Flexible China Warehousing</h3>
+        <p>Short-term free storage. Split stock and schedule partial shipments to different warehouses as you sell.</p>
+      </div>
+      <div class="mod-card">
+        <div class="num">05</div>
+        <h3>Global Shipping &amp; Inbound Arrangement</h3>
+        <p>Arrange sea, air or express, prepare customs documents, and deliver to platform fulfillment centers or end consumers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section id="why">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Why Work With Us</span>
+      <h2>Built for <em>Multi-Channel Sellers</em></h2>
+      <p>Three things that make one batch of goods work harder across every storefront.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="w-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div>
+          <h3>Multi-channel ready</h3>
+          <p>One batch of goods can serve several marketplaces — no separate production runs needed.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="w-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+        <div>
+          <h3>Compliance-first</h3>
+          <p>We know each platform's inbound rules, so shipments are accepted instead of rejected or penalized.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="w-ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+        <div>
+          <h3>Unified inventory control</h3>
+          <p>Store in China and allocate stock dynamically according to your sales demand.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="services-alt">
+  <div class="container">
+    <div class="sec-head">
+      <span class="pill">Pricing Overview</span>
+      <h2>Transparent, <em>Itemized Costs</em></h2>
+      <p>Each line is quoted separately, so you only pay for the work your channels actually need.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="ptable">
+        <thead><tr><th>Service</th><th>Pricing</th></tr></thead>
+        <tbody>
+          <tr><td>Sourcing &amp; order follow-up</td><td>Custom, based on product and order value</td></tr>
+          <tr><td>QC, labeling &amp; prep labor</td><td>Hourly rate or per-unit quote</td></tr>
+          <tr><td>Kitting / bundle assembly</td><td>Quoted per set</td></tr>
+          <tr><td>China warehouse storage</td><td>Free for an agreed initial period; low rate after</td></tr>
+          <tr><td>Photography &amp; design</td><td>Custom quote</td></tr>
+          <tr><td>Full dedicated sourcing agent</td><td>Fixed fee or percentage-based</td></tr>
+          <tr><td>Consumables (poly bags, labels, etc.)</td><td>Passed through at cost</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">Indicative only — every quote is built around your product, volume and sales channels.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-head"><span class="pill">Good to Know</span><h2>Frequently Asked <em>Questions</em></h2><p>Quick answers to the questions multi-channel sellers ask most.</p></div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span class="q-left"><span class="sign"></span>Can you prep the same goods for multiple platforms at the same time?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. We split the inventory and apply the correct labeling and packaging for each channel, so one batch can feed several marketplaces.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>What if the platform rejects my shipment?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>We check compliance before dispatch. For higher-risk channels, you can add an extra pre-shipment audit.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>How long does prep take?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>It depends on volume. Typical turnaround is 1–3 working days after goods arrive at our warehouse.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Do you handle direct-to-consumer orders for Shopify?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. We support one-piece dropshipping from our China warehouse, with branded packing and insert cards.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <h2>Ready to streamline your supply chain?</h2>
+  <p>Send your product details and sales channels for a tailored quote.</p>
+  <a class="btn white" href="index.html#quote">Get A Free Quote Now</a>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+      <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
+    </div>
+    <div>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Sourcing Tutorial</a></li>
+        <li><a href="resources.html#topics">Blogs</a></li>
+        <li><a href="service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <ul>
+        <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="private-label.html">Private Label</a></li>
+        <li><a href="product-development.html">Product Development</a></li>
+        <li><a href="shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="quality-control.html">Quality Control</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:patrick@fulfill-lab.cn">📧 patrick@fulfill-lab.cn</a></li>
+        <li><a href="mailto:business@fulfill-lab.cn">📧 business@fulfill-lab.cn</a></li>
+        <li><a href="https://wa.me/8614704978931">💬 WhatsApp: +86 147 0497 8931</a></li>
+        <li><a href="#">📍 Shenzhen, China</a></li>
+        <li><a href="#">🕘 Mon–Sat, 9:00–19:00 (GMT+8)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Fulfill Lab. All rights reserved. Your reliable China sourcing partner.</div>
+</footer>
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click',function(){
+    var ul=document.querySelector('nav ul');
+    if(ul.style.display==='flex'){ul.style.display='none';}
+    else{ul.style.display='flex';ul.style.flexDirection='column';ul.style.position='absolute';ul.style.top='72px';ul.style.right='24px';ul.style.background='#2e2e31';ul.style.padding='20px';ul.style.borderRadius='12px';ul.style.boxShadow='0 10px 30px rgba(0,0,0,.5)';}
+  });
+</script>
+
+</body>
+</html>

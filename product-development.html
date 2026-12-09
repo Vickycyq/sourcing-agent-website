@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Development — Fulfill Lab | China Sourcing Agent</title>
+<meta name="description" content="Turn your product idea into a real product: design support, prototyping, mold making and sampling with a China sourcing agent.">
+<meta name="keywords" content="product development china, product prototyping, mold making, custom product design, new product sourcing">
+<link rel="canonical" href="https://fulfill-lab.cn/product-development">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Product Development — Fulfill Lab | China Sourcing Agent">
+<meta property="og:description" content="Turn your product idea into a real product: design support, prototyping, mold making and sampling with a China sourcing agent.">
+<meta property="og:url" content="https://fulfill-lab.cn/product-development">
+<meta property="og:image" content="https://fulfill-lab.cn/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Product Development Service",
+  "provider": {
+    "@type": "Organization",
+    "name": "Fulfill Lab",
+    "email": "business@fulfill-lab.cn",
+    "telephone": "+8614704978931",
+    "address": {"@type": "PostalAddress", "addressLocality": "Shenzhen", "addressCountry": "CN"}
+  },
+  "url": "https://fulfill-lab.cn/product-development",
+  "areaServed": "Worldwide"
+}
+</script>
+<style>
+  :root{
+    --bg:#3d3d40; --bg-2:#343437; --bg-3:#2e2e31; --card:#454548;
+    --orange:#f26a21; --orange-2:#ff8a3c; --orange-dark:#d15415;
+    --text:#ffffff; --muted:#c9c9cc; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,"PingFang SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+  img{max-width:100%;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px;}
+  svg.licon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:1em;height:1em;display:block;}
+
+  /* ===== NAV ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(46,46,49,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
+  nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
+  nav a:hover,nav a.active{color:var(--orange-2);}
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;}
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:250px;list-style:none;padding:10px;margin:0;background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:200;}
+  nav .has-drop:hover > .dropdown,nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{display:block;padding:10px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;}
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(242,106,33,.35);transition:transform .15s,box-shadow .15s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,106,33,.45);}
+  .btn.white{background:#fff;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .hamburger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== SECTIONS ===== */
+  section{padding:84px 0;}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 48px;}
+  .sec-head .pill{display:inline-block;background:rgba(242,106,33,.15);color:var(--orange-2);border:1px solid rgba(242,106,33,.4);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:16px;}
+  .sec-head h2{font-size:38px;font-weight:900;line-height:1.2;margin-bottom:14px;}
+  .sec-head h2 em{font-style:normal;color:var(--orange-2);}
+  .sec-head p{color:var(--muted);font-size:16px;}
+
+  /* page hero */
+  .page-hero{position:relative;background:radial-gradient(ellipse 60% 70% at 80% 20%,rgba(242,106,33,.2),transparent 60%),var(--bg);padding:70px 0 30px;text-align:center;}
+  .page-hero .tag{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:20px;}
+  .page-hero h1{font-size:52px;font-weight:900;line-height:1.14;text-transform:uppercase;margin-bottom:14px;}
+  .page-hero h1 em{font-style:normal;color:var(--orange-2);}
+  .page-hero p{color:var(--muted);font-size:17px;max-width:720px;margin:0 auto;}
+
+  /* plan cards */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:38px;}
+  .plan{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:30px 28px;position:relative;overflow:hidden;}
+  .plan.featured{border-color:rgba(242,106,33,.7);box-shadow:0 16px 40px rgba(242,106,33,.14);}
+  .plan .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:0 0 0 12px;}
+  .plan h3{font-size:23px;font-weight:900;margin-bottom:6px;}
+  .plan .sub{color:var(--orange-2);font-size:14px;font-weight:700;margin-bottom:18px;}
+  .plan .price{font-size:42px;font-weight:900;color:#fff;line-height:1;}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:600;}
+  .plan > p{color:var(--muted);font-size:14px;margin:14px 0 18px;}
+  .plan ul{list-style:none;}
+  .plan ul li{position:relative;padding-left:26px;margin-bottom:9px;color:var(--muted);font-size:14px;}
+  .plan ul li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .plan ul li::after{content:"";position:absolute;left:4px;top:10px;width:5px;height:8px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* comparison table */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3);}
+  table.compare{width:100%;min-width:660px;border-collapse:collapse;}
+  table.compare th,table.compare td{padding:17px 20px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;}
+  table.compare th:first-child,table.compare td:first-child{text-align:left;font-weight:700;color:#fff;}
+  table.compare thead th{background:rgba(242,106,33,.13);font-size:16px;font-weight:900;}
+  table.compare thead th:first-child{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:1px;}
+  table.compare thead th:nth-child(2){color:var(--orange-2);}
+  table.compare tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.compare tbody tr:last-child td{border-bottom:none;}
+  .tick,.cross{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:15px;font-weight:900;}
+  .tick{background:rgba(242,106,33,.16);color:var(--orange-2);border:1.5px solid rgba(242,106,33,.5);}
+  .cross{background:rgba(255,255,255,.05);color:#77777d;border:1.5px solid rgba(255,255,255,.12);}
+  .table-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+
+  /* service rows */
+  .services-alt{background:var(--bg-2);}
+  .svc-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;
+    background:var(--card);border:1px solid rgba(255,255,255,.13);border-radius:20px;
+    padding:34px;margin-bottom:28px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .svc-row:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+  .svc-row:last-child{margin-bottom:0;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .svc-visual{
+    border-radius:16px;aspect-ratio:16/10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 40% 30%,#515157,#3a3a3e 70%);
+    border:1px solid rgba(242,106,33,.28);
+  }
+  .svc-visual svg{width:86%;height:86%;}
+  .svc-visual img{width:100%;height:100%;object-fit:cover;display:block;}
+  .svc-visual > img{width:100%;height:100%;object-fit:cover;display:block;}
+  /* photo placeholders — replace .img-ph with a real <img> later */
+  .svc-visual.img-ph{background:rgba(255,255,255,.02);border:1.5px dashed rgba(242,106,33,.5);}
+  .img-ph .ph-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;height:100%;text-align:center;padding:22px;}
+  .img-ph .ph-inner svg{width:46px;height:46px;color:var(--orange-2);flex:none;}
+  .img-ph .ph-inner span{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--orange-2);}
+  .img-ph .ph-inner small{font-size:12px;color:var(--muted);line-height:1.5;max-width:280px;}
+  .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
+  .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
+  .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+  .svc-body ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;}
+  .svc-body ul.method-list{grid-template-columns:1fr;gap:14px 0;}
+  .svc-body ul.method-list li{font-size:14px;line-height:1.55;}
+  .svc-body ul.method-list li b{color:#fff;}
+  .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
+  .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
+
+  /* strip */
+  .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
+  .strip h2{font-size:32px;font-weight:900;text-transform:uppercase;margin-bottom:10px;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .strip p{color:rgba(255,255,255,.92);font-size:16px;margin-bottom:26px;}
+  .strip .btn.white{padding:16px 40px;font-size:17px;}
+
+  /* footer */
+  footer{background:var(--bg-3);padding:60px 0 0;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
+  .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
+  .foot-grid ul{list-style:none;}
+  .foot-grid ul li{margin-bottom:10px;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
+  .foot-grid a:hover{color:var(--orange-2);}
+  .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
+
+  @media(max-width:1024px){
+    nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
+    .page-hero h1{font-size:42px;}
+    .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
+  }
+  @media(max-width:768px){
+    nav > ul{display:none;}
+    .hamburger{display:block;}
+    nav .has-drop::after{display:none;}
+    nav .dropdown{position:static;min-width:0;opacity:1;visibility:visible;transform:none;background:transparent;border:none;box-shadow:none;padding:4px 0 6px 14px;margin:0;}
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
+    .page-hero h1{font-size:32px;}
+    .plans,.svc-row{grid-template-columns:1fr;}
+    .svc-row.reverse .svc-visual{order:0;}
+    .svc-body ul{grid-template-columns:1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
+    .sec-head h2{font-size:28px;}
+  }
+
+
+  /* ===== FEATURE GRID ===== */
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .feature{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:24px 18px;text-align:center;transition:transform .2s,border-color .2s;}
+  .feature:hover{transform:translateY(-4px);border-color:var(--orange);}
+  .feature .ico{width:50px;height:50px;border-radius:12px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;color:var(--orange-2);font-size:24px;background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);}
+  .feature h3{font-size:15px;font-weight:800;margin-bottom:7px;}
+  .feature p{color:var(--muted);font-size:13px;}
+  @media(max-width:1024px){.features{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:768px){.features{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html#top">Home</a></li>
+        <li class="has-drop">
+          <a href="service.html">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+            <li><a href="service.html#dropshipping">Dropshipping</a></li>
+            <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+            <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="index.html#full-services" class="active">Solutions <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="private-label.html">Private Label</a></li><li><a href="product-development.html" class="active">Product Development</a></li><li><a href="shipping-solution.html">Shipping Solution</a></li><li><a href="ecommerce-service.html">Ecommerce Service</a></li><li><a href="quality-control.html">Quality Control</a></li>
+          </ul>
+        </li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#benefits">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#quote" class="btn">Get A Free Quote</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger">☰</button>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="tag"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2l1.9 5.8L20 9l-6.1 1.2L12 16l-1.9-5.8L4 9l6.1-1.2z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>PRODUCT DEVELOPMENT</span>
+    <h1>From Idea to <em>Real Product</em></h1>
+    <p>Got a product idea but no blueprint? We help you design, prototype and manufacture it — from the first sketch and samples to tooling and mass production.</p>
+  </div>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview" style="padding-top:40px;">
+  <div class="container">
+    <div class="sec-head"><span class="pill">How We Help</span><h2>Idea In, <em>Product Out</em></h2><p>A single partner to move your concept from paper to a manufacturable, sellable product.</p></div>
+    <div class="features"><div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2l1.9 5.8L20 9l-6.1 1.2L12 16l-1.9-5.8L4 9l6.1-1.2z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></div><h3>Concept to Prototype</h3><p>We turn rough ideas into working samples you can hold.</p></div><div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div><h3>Design for Manufacturing</h3><p>Refine structure and materials to cut cost and complexity.</p></div><div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h3>Tooling & Mold Support</h3><p>Injection molds and tooling arranged, tested and managed.</p></div><div class="feature"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>IP Protection</h3><p>NDAs and controlled access keep your design secure.</p></div></div>
+  </div>
+</section>
+
+<!-- ================= DETAILS ================= -->
+<section id="details" class="services-alt">
+  <div class="container">
+    <div class="sec-head"><span class="pill">What We Do</span><h2>Four Steps, <em>Idea to Shipment</em></h2><p>From costing and prototypes to packaging and bulk production — one team keeps the whole build on track.</p></div>
+
+    <!-- 01 · Factory & costing | PHOTO PLACEHOLDER: replace the whole .svc-visual.img-ph block below with a .svc-visual div containing an img tag -->
+    <article class="svc-row" id="factory-costing">
+      <div class="svc-visual"><img src="images/product-development-costing.jpg" alt="Costing a project with factory quotes, calculator and supplier notes" loading="lazy"></div>
+      <div class="svc-body">
+        <h3><span>01 /</span>Find the Factory &amp; Cost Your Project</h3>
+        <p>We match you with the right China factories and lay out the full cost of development — prototype, tooling, testing, bulk order, packaging and shipping — with sound advice on materials and methods.</p>
+        <ul><li>Vetted factory shortlist</li><li>Full cost breakdown, no surprises</li><li>Prototype, mold &amp; bulk costs</li><li>Materials &amp; process advice</li></ul>
+      </div>
+    </article>
+
+    <!-- 02 · Prototype | PHOTO PLACEHOLDER -->
+    <article class="svc-row reverse" id="prototype">
+      <div class="svc-visual"><img src="images/product-development-prototype.jpg" alt="Machined prototype and mold tooling blocks on a pallet" loading="lazy"></div>
+      <div class="svc-body">
+        <h3><span>02 /</span>Build a Prototype From Your Idea</h3>
+        <p>We work with the factory to turn your 3D design into a real sample — often from around $100, ready in a week — so you can see and test it before committing to a mold.</p>
+        <ul class="method-list">
+          <li><b>Handmade products</b> (apparel, wooden toys) — samples match the final bulk order.</li>
+          <li><b>Products needing molds</b> (hard plastics, metal parts) — we 3D-print a sample first, so you can check look and feel before investing thousands in tooling.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 03 · Packaging | PHOTO PLACEHOLDER -->
+    <article class="svc-row" id="packaging-design">
+      <div class="svc-visual"><img src="images/product-development-packaging.jpg" alt="Flat printed carton dielines laid out for artwork approval" loading="lazy"></div>
+      <div class="svc-body">
+        <h3><span>03 /</span>Customize the Packaging</h3>
+        <p>No need to hunt for packaging suppliers or designers. We work with cost-effective box makers, and our in-house designers shape the artwork and revise it until you're happy.</p>
+        <ul><li>Trusted packaging suppliers</li><li>In-house design support</li><li>Revisions until approved</li><li>Retail-ready artwork</li></ul>
+      </div>
+    </article>
+
+    <!-- 04 · Mass production & shipping | PHOTO PLACEHOLDER -->
+    <article class="svc-row reverse" id="mass-production">
+      <div class="svc-visual"><img src="images/product-development-shipping.jpg" alt="Container being loaded with finished cartons" loading="lazy"></div>
+      <div class="svc-body">
+        <h3><span>04 /</span>Start Production &amp; Arrange Shipment</h3>
+        <p>Once samples are approved, bulk production begins. We follow the run closely and verify quality before the goods leave China.</p>
+        <ul><li>Production follow-up</li><li>Pre-shipment quality inspection</li><li>Batch consistency checks</li><li>Door-to-door shipping</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= HOW ================= -->
+<section class="how" id="how-it-works">
+  <div class="container">
+    <div class="sec-head"><span class="pill">How It Works</span><h2>A Clear Process, <em>Start to Finish</em></h2><p>Here is how we move your project forward, step by step.</p></div>
+    <div class="steps4">
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h4><span>Step 1:</span> Share Your Concept</h4>
+        <p>Sketches, photos or a description — enough to start.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h4><span>Step 2:</span> Feasibility & Quote</h4>
+        <p>We assess manufacturability and send a clear quote.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2l1.9 5.8L20 9l-6.1 1.2L12 16l-1.9-5.8L4 9l6.1-1.2z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></div>
+        <h4><span>Step 3:</span> Prototype & Refine</h4>
+        <p>Samples are made, tested and improved with you.</p>
+      </div>
+      <div class="step-card">
+        <div class="ico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+        <h4><span>Step 4:</span> Tooling & Production</h4>
+        <p>We build the mold and move into full production.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-head"><span class="pill">Good to Know</span><h2>Frequently Asked <em>Questions</em></h2><p>Quick answers to the questions we hear most about this service.</p></div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span class="q-left"><span class="sign"></span>Can you make a product from just my idea?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Yes. A clear description, photos or a similar sample is enough to start a feasibility discussion. We fill in the technical details with you.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>How much do samples cost?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>It depends on complexity. Sample fees are quoted upfront and can often be credited against a later bulk order.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>Who owns the mold?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>When you pay for the tooling, the mold belongs to you. We keep it maintained and can transfer it if production moves.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q-left"><span class="sign"></span>How long does development take?</span><span class="chev">›</span></summary>
+        <div class="answer"><p>Simple items can be sampled within 7–15 days; products needing molds take longer, and we confirm the timeline before we start.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <h2>Have a Product Idea?</h2>
+  <p>Tell us what you are imagining — get a free development assessment within 24 hours.</p>
+  <a class="btn white" href="index.html#quote">Get A Free Quote Now</a>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="index.html"><img src="logo.png" alt="Fulfill Lab logo"></a>
+      <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
+    </div>
+    <div>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Sourcing Tutorial</a></li>
+        <li><a href="resources.html#topics">Blogs</a></li>
+        <li><a href="service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <ul>
+        <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="private-label.html">Private Label</a></li>
+        <li><a href="product-development.html">Product Development</a></li>
+        <li><a href="shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="quality-control.html">Quality Control</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:patrick@fulfill-lab.cn">📧 patrick@fulfill-lab.cn</a></li>
+        <li><a href="mailto:business@fulfill-lab.cn">📧 business@fulfill-lab.cn</a></li>
+        <li><a href="https://wa.me/8614704978931">💬 WhatsApp: +86 147 0497 8931</a></li>
+        <li><a href="#">📍 Shenzhen, China</a></li>
+        <li><a href="#">🕘 Mon–Sat, 9:00–19:00 (GMT+8)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Fulfill Lab. All rights reserved. Your reliable China sourcing partner.</div>
+</footer>
+
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click',function(){
+    var ul=document.querySelector('nav ul');
+    if(ul.style.display==='flex'){ul.style.display='none';}
+    else{ul.style.display='flex';ul.style.flexDirection='column';ul.style.position='absolute';ul.style.top='72px';ul.style.right='24px';ul.style.background='#2e2e31';ul.style.padding='20px';ul.style.borderRadius='12px';ul.style.boxShadow='0 10px 30px rgba(0,0,0,.5)';}
+  });
+</script>
+
+</body>
+</html>

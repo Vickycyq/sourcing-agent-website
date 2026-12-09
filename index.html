@@ -264,7 +264,7 @@
   .strip .btn.white{padding:16px 40px;font-size:17px;}
 
   /* ===== PRODUCTS ===== */
-  .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .pcard{
     background:var(--card);border-radius:var(--radius);
     padding:28px 22px;text-align:center;border:1px solid rgba(255,255,255,.07);
@@ -281,6 +281,7 @@
   }
   .pcard h3{font-size:16px;font-weight:800;margin-bottom:8px;}
   .pcard p{color:var(--muted);font-size:12.5px;line-height:1.5;}
+  .prod-more{text-align:center;margin-top:34px;}
 
   /* ===== PROCESS ===== */
   .process{background:var(--bg-2);}
@@ -306,7 +307,7 @@
   .step p{color:var(--muted);font-size:14px;}
 
   /* ===== FULL SERVICES ===== */
-  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .svc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;}
   .svc{
     background:var(--card);border-radius:14px;
     padding:22px 18px;display:flex;align-items:center;gap:14px;
@@ -365,11 +366,11 @@
 
   /* ===== FOOTER ===== */
   footer{background:var(--bg-3);padding:60px 0 0;}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
   .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
   .foot-grid ul{list-style:none;}
   .foot-grid ul li{margin-bottom:10px;}
-  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
   .foot-grid a:hover{color:var(--orange-2);}
   .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
   .foot-bottom{
@@ -405,7 +406,7 @@
     .float-card{padding:10px 14px;font-size:12px;}
     .cards3,.benefits .cards6{grid-template-columns:1fr;}
     .prod-grid,.svc-grid{grid-template-columns:repeat(2,1fr);}
-    .foot-grid{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
     .hero h1{font-size:34px;}
     .sec-head h2{font-size:28px;}
     .form-row{grid-template-columns:1fr;}
@@ -435,16 +436,16 @@
         <li class="has-drop">
           <a href="#full-services">Solutions <span class="caret"></span></a>
           <ul class="dropdown">
-            <li><a href="#services">Private label</a></li>
-            <li><a href="#services">Product Development</a></li>
-            <li><a href="#full-services">Shipping solution</a></li>
-            <li><a href="#full-services">Amazon FBA</a></li>
-            <li><a href="#benefits">Quality control</a></li>
+            <li><a href="private-label.html">Private label</a></li>
+            <li><a href="product-development.html">Product Development</a></li>
+            <li><a href="shipping-solution.html">Shipping solution</a></li>
+            <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+            <li><a href="quality-control.html">Quality control</a></li>
           </ul>
         </li>
-        <li><a href="#products">Products</a></li>
+        <li><a href="products.html">Products</a></li>
         <li><a href="#benefits">About</a></li>
-        <li><a href="#process">Resources</a></li>
+        <li><a href="resources.html">Resources</a></li>
         <li><a href="#quote" class="btn">Get A Free Quote</a></li>
       </ul>
     </nav>
@@ -470,8 +471,8 @@
         You sell, we handle the rest.
       </p>
       <div class="cta-row">
-        <a class="btn" href="#quote">Find new suppliers</a>
-        <a class="btn" href="#contact">Manage my suppliers</a>
+        <a class="btn" href="service.html">Find new suppliers</a>
+        <a class="btn" href="service.html">Manage my suppliers</a>
       </div>
       <div class="cta-sub">
         <a class="btn ghost" href="service.html">Explore Our Services →</a>
@@ -625,23 +626,29 @@
       <p>Thanks to China's manufacturing industry and our long-term supplier network, we can source almost any product category.</p>
     </div>
     <div class="prod-grid">
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M4 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 13a2 2 0 0 1 4 0v1h12v-1a2 2 0 0 1 4 0v4H2z"/><line x1="5" y1="20" x2="5" y2="18"/><line x1="19" y1="20" x2="19" y2="18"/></svg></div><h3>Furniture</h3><p>Compare vendors on price &amp; quality to balance costs and boost your margins.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M9 3h6l4 9H5z"/><line x1="12" y1="12" x2="12" y2="19"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div><h3>Home Decor</h3><p>From sampling to production follow-up and shipping — all details handled in China.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M16 3l4 3-2 4-2-1v12H8V9l-2 1-2-4 4-3a4 4 0 0 0 8 0z"/></svg></div><h3>Clothes &amp; Fabric</h3><p>Fabric, trimmings and garment sourcing — on time and at a reasonable price.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M14 3a2 2 0 1 0-4 0c0 1.2.8 1.8 1.6 2.4L12 6"/><path d="M12 6L3 13v2h18v-2z"/></svg></div><h3>Underwear</h3><p>Deep knowledge of underwear &amp; lingerie industrial clusters and certifications.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><polyline points="12 10 12 12 14 12"/><path d="M9.5 6.2L10 2h4l.5 4.2M9.5 17.8L10 22h4l.5-4.2"/></svg></div><h3>Watches</h3><p>Supply network of watch manufacturers &amp; wholesalers for OEM/ODM projects.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div><h3>Toys</h3><p>Partnering with 60+ major toy manufacturers to lower cost and supply risk.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3L8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg></div><h3>Jewelry</h3><p>Aggregating offers from thousands of jewelry wholesalers and makers.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M6 2L3 7v14a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7l-3-5z"/><line x1="3" y1="7" x2="21" y2="7"/><path d="M16 11a4 4 0 0 1-8 0"/></svg></div><h3>Handbags</h3><p>Best factory-direct rates plus free 60-day goods storage and inspection.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div><h3>Plastic Products</h3><p>Timely plastic product sourcing with quality managed end to end.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><h3>Mobile Accessories</h3><p>One-stop sourcing from purchase to shipment for mobile accessories.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><circle cx="7" cy="7.5" r="1.7"/><circle cx="12" cy="5.5" r="1.7"/><circle cx="17" cy="7.5" r="1.7"/><circle cx="4" cy="11.5" r="1.6"/><circle cx="20" cy="11.5" r="1.6"/><path d="M7.5 17c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5-1.8 4-4.5 4-4.5-1.5-4.5-4z"/></svg></div><h3>Pet Supplies</h3><p>Ride the fast-growing pet market with reliable China pet product suppliers.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/></svg></div><h3>Electronics</h3><p>Engineers evaluate your BOM to ensure high-quality electrical components.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2.4-4.8A2 2 0 0 0 13.8 4h-3.6a2 2 0 0 0-1.8 1.2L6 10l-2.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div><h3>Car Accessories</h3><p>Strategic sourcing and supply chain management for OEM &amp; ODM auto parts.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div><h3>Lights</h3><p>All supplier work managed for you — faster, cheaper, from factory to warehouse.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20"/><path d="M4.9 4.9c3.5 3.5 3.5 10.7 0 14.2M19.1 4.9c-3.5 3.5-3.5 10.7 0 14.2"/></svg></div><h3>Sports Goods</h3><p>Sports &amp; outdoor gear sourced from verified factories at competitive prices.</p></div>
-      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div><h3>More Categories</h3><p>Anything else? If it's made in China, we can source it for you.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/></svg></div><h3>Electronic Components</h3><p>Chips, boards and passive parts, checked against your datasheet.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="13" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg></div><h3>Consumer Electronics</h3><p>Small appliances and smart devices built to your spec and certifications.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><h3>Mobile Accessories</h3><p>Cases, cables, chargers and mounts from established accessory factories.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><circle cx="9" cy="12.5" r="1.2"/><circle cx="15" cy="12.5" r="1.2"/><line x1="9.5" y1="16.5" x2="14.5" y2="16.5"/><line x1="12" y1="7" x2="12" y2="4"/><circle cx="12" cy="2.6" r="1"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/></svg></div><h3>AI Hardware &amp; Robotics</h3><p>Sensors, AI devices and robotics, from prototype to small-batch output.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M4 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 13a2 2 0 0 1 4 0v1h12v-1a2 2 0 0 1 4 0v4H2z"/><line x1="5" y1="20" x2="5" y2="18"/><line x1="19" y1="20" x2="19" y2="18"/></svg></div><h3>Furniture</h3><p>Flat-pack and upholstered furniture compared on price and finish.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></div><h3>Home Goods</h3><p>Kitchenware, storage and decor from vetted homeware suppliers.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div><h3>Lighting</h3><p>Indoor, outdoor and decorative lighting with certification handled.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Garden &amp; Tools</h3><p>Hand tools, power tools and garden gear at factory-direct prices.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="7" y="9" width="10" height="12" rx="2"/><path d="M10 9V6h4v3"/><line x1="7" y1="14" x2="17" y2="14"/></svg></div><h3>Beauty &amp; Personal Care</h3><p>Skincare, haircare and cosmetics filled, labelled and packed to compliance.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg></div><h3>Toys</h3><p>Age-graded toys tested to EN71 or ASTM and packed for retail.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M4 4h3l3.5 10H20"/><circle cx="9" cy="19" r="1.8"/><circle cx="18" cy="19" r="1.8"/><path d="M10 4a8 8 0 0 1 8 8h-8z"/></svg></div><h3>Baby &amp; Kids</h3><p>Nursery, feeding and kids gear sourced with safety paperwork in place.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M4 9v6"/><path d="M7 6v12"/><path d="M17 6v12"/><path d="M20 9v6"/><line x1="7" y1="12" x2="17" y2="12"/></svg></div><h3>Sports &amp; Outdoor</h3><p>Fitness, camping and outdoor equipment from specialist manufacturers.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><circle cx="7" cy="7.5" r="1.7"/><circle cx="12" cy="5.5" r="1.7"/><circle cx="17" cy="7.5" r="1.7"/><circle cx="4" cy="11.5" r="1.6"/><circle cx="20" cy="11.5" r="1.6"/><path d="M7.5 17c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5-1.8 4-4.5 4-4.5-1.5-4.5-4z"/></svg></div><h3>Pet Supplies</h3><p>Pet toys, grooming and feeding products for a fast-growing market.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2.4-4.8A2 2 0 0 0 13.8 4h-3.6a2 2 0 0 0-1.8 1.2L6 10l-2.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div><h3>Automotive Products</h3><p>OEM and aftermarket parts, tools and accessories for vehicles.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M3 21V11l5 3V11l5 3V6l8 4v11z"/><line x1="3" y1="21" x2="21" y2="21"/><line x1="17" y1="14" x2="17" y2="17"/></svg></div><h3>Commercial Machinery</h3><p>Production and packaging machines quoted, inspected and shipped.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5"/><line x1="12" y1="12" x2="12" y2="22"/></svg></div><h3>Packaging &amp; Printing</h3><p>Custom boxes, labels and printed materials matched to your artwork.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M20 11.5l-8.5 8.5a5 5 0 0 1-7-7l9-9a3.5 3.5 0 0 1 5 5l-9 9a2 2 0 0 1-3-3l8-8"/></svg></div><h3>Office Supplies</h3><p>Stationery, desk accessories and office furniture for wholesale buyers.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3L8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg></div><h3>Jewelry</h3><p>Fine and fashion jewelry from casting through plating and setting.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><line x1="3" y1="9.3" x2="21" y2="9.3"/><line x1="3" y1="14.6" x2="21" y2="14.6"/><line x1="9" y1="4" x2="9" y2="9.3"/><line x1="15" y1="9.3" x2="15" y2="14.6"/><line x1="9" y1="14.6" x2="9" y2="20"/></svg></div><h3>Building Materials &amp; Hardware</h3><p>Tiles, fittings and hardware consolidated for construction projects.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="21" y1="10" x2="21" y2="14"/><path d="M11 9.5l-2 3h3l-2 3"/></svg></div><h3>New Energy</h3><p>Solar, battery storage and EV accessories from qualified makers.</p></div>
+      <div class="pcard"><div class="pico"><svg class="licon" viewBox="0 0 24 24"><path d="M20.8 6.6a5.5 5.5 0 0 0-7.8 0L12 7.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Adult Products</h3><p>Discreet sourcing, packaging and shipping for intimate wellness products.</p></div>
     </div>
+    <div class="prod-more"><a class="btn" href="products.html">View All Product Categories →</a></div>
   </div>
 </section>
 
@@ -686,19 +693,16 @@
 <section id="full-services">
   <div class="container">
     <div class="sec-head">
-      <span class="pill">Full Services</span>
-      <h2>We Help You Import From China — <em>Full Services</em></h2>
+      <span class="pill">Solutions</span>
+      <h2>We Help You Import From China — <em>Solutions</em></h2>
       <p>Everything you need across the entire sourcing journey, in one place.</p>
     </div>
     <div class="svc-grid">
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><span>Supplier Sourcing</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span>Negotiation &amp; Contracts</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><span>Quality Inspection</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div><span>Warehouse &amp; Storage</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div><span>Shipping &amp; Freight</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><span>Product Photography</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div><span>Amazon FBA Prep</span></div>
-      <div class="svc"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><span>Dropshipping</span></div>
+      <a class="svc" href="private-label.html"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div><span>Private Label</span></a>
+      <a class="svc" href="product-development.html"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div><span>Product Development</span></a>
+      <a class="svc" href="shipping-solution.html"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div><span>Shipping Solution</span></a>
+      <a class="svc" href="ecommerce-service.html"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div><span>Ecommerce Service</span></a>
+      <a class="svc" href="quality-control.html"><div class="ico"><svg class="licon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><span>Quality Control</span></a>
     </div>
   </div>
 </section>
@@ -771,22 +775,32 @@
       <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
     </div>
     <div>
-      <h4>Services</h4>
+      <h4>Main Menu</h4>
       <ul>
-        <li><a href="#services">Product Sourcing</a></li>
-        <li><a href="#services">Custom Manufacturing</a></li>
-        <li><a href="#full-services">Quality Inspection</a></li>
-        <li><a href="#full-services">Shipping &amp; Freight</a></li>
-        <li><a href="#full-services">Dropshipping</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="resources.html">Sourcing Tutorial</a></li>
+        <li><a href="resources.html#topics">Blogs</a></li>
+        <li><a href="service.html#pricing">Pricing Plans</a></li>
       </ul>
     </div>
     <div>
-      <h4>Company</h4>
+      <h4>Service</h4>
       <ul>
-        <li><a href="#benefits">Why Choose Us</a></li>
-        <li><a href="#products">Products We Source</a></li>
-        <li><a href="#process">How It Works</a></li>
-        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="private-label.html">Private Label</a></li>
+        <li><a href="product-development.html">Product Development</a></li>
+        <li><a href="shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="quality-control.html">Quality Control</a></li>
       </ul>
     </div>
     <div>

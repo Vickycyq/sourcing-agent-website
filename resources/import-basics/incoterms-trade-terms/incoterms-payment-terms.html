@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incoterms and Payment Terms: T/T, L/C and Risk | Fulfill Lab</title>
+<meta name="description" content="Incoterms split cargo risk; payment terms split money risk. Learn T/T, L/C and D/P traps and which documents banks actually check.">
+<link rel="canonical" href="https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms">
+<link rel="icon" type="image/png" href="../../../logo.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Incoterms and Payment Terms: T/T, L/C and Risk | Fulfill Lab">
+<meta property="og:description" content="Incoterms split cargo risk; payment terms split money risk. Learn T/T, L/C and D/P traps and which documents banks actually check.">
+<meta property="og:url" content="https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms">
+<meta property="og:image" content="https://fulfill-lab.cn/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms#article",
+      "headline": "Incoterms + Payment Terms: T/T, L/C and Risk Control",
+      "description": "Incoterms split cargo risk; payment terms split money risk. Learn T/T, L/C and D/P traps and which documents banks actually check.",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Fulfill Lab",
+        "url": "https://fulfill-lab.cn"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fulfill Lab",
+        "url": "https://fulfill-lab.cn"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fulfill-lab.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://fulfill-lab.cn/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Import Basics",
+          "item": "https://fulfill-lab.cn/resources/import-basics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Incoterms & Trade Terms",
+          "item": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Incoterms and Payment Terms",
+          "item": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fulfill-lab.cn/resources/import-basics/incoterms-trade-terms/incoterms-payment-terms#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do Incoterms 2020 cover payment terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Incoterms 2020 sets costs, tasks and risk transfer. It does not set the payment time, place, method or currency. Write payment terms as a separate clause."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which payment term is safest for an importer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Advance T/T gives the seller the most protection and you the least. An L/C at sight balances the two. The right payment terms depend on the order size and how long you have traded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use an L/C with EXW?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Under EXW the seller has no transport document to present, and the payment terms will not fix that. The L/C would need to accept a warehouse receipt instead. That is rare in practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does an L/C need an insurance certificate under CIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CIF obliges the seller to insure. Under UCP 600 Article 28, the bank wants evidence of cover dated no later than shipment, in the credit's currency, for at least 110% of the CIF value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the FCA on-board bill of lading provision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An Incoterms 2020 option. The buyer instructs its carrier to issue an on-board B/L to the seller after loading. You must agree it in the contract. It is not automatic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a cover note acceptable under UCP 600?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Article 28 requires a document issued and signed by an insurer, underwriter or their agent. A broker's cover note fails that test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I pay the T/T balance after the goods arrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pay against a copy of the bill of lading. Once the goods land, you have less leverage and the storage clock is running."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is D/P risky with air freight or telex release?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "D/P relies on the bank holding an original ocean B/L. An air waybill is not a document of title. A telex release gives the buyer the goods without the paper. In both cases the bank loses control."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#3d3d40; --bg-2:#343437; --bg-3:#2e2e31; --card:#454548;
+    --orange:#f26a21; --orange-2:#ff8a3c; --orange-dark:#d15415;
+    --text:#ffffff; --muted:#c9c9cc; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,"PingFang SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+  img{max-width:100%;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px;}
+  svg.licon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:1em;height:1em;display:block;}
+
+  /* ===== NAV ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(46,46,49,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .logo{display:flex;align-items:center;}
+  .logo img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4));}
+  nav > ul{display:flex;gap:26px;list-style:none;align-items:center;}
+  nav > ul > li{position:relative;}
+  nav a{font-size:15px;font-weight:600;color:var(--muted);transition:color .2s;}
+  nav a:hover,nav a.active{color:var(--orange-2);}
+  nav .has-drop > a{display:inline-flex;align-items:center;gap:7px;}
+  nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-5px;transition:transform .2s,margin .2s;}
+  nav .has-drop::after{content:"";position:absolute;top:100%;left:0;width:100%;height:14px;}
+  nav .dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:250px;list-style:none;padding:10px;margin:0;background:#2e2e31;border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:200;}
+  nav .has-drop:hover > .dropdown,nav .has-drop:focus-within > .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  nav .has-drop:hover > a .caret,nav .has-drop:focus-within > a .caret{transform:rotate(225deg);margin-top:2px;}
+  nav .has-drop:hover > a{color:var(--orange-2);}
+  nav .dropdown a{display:block;padding:10px 14px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap;}
+  nav .dropdown a:hover{background:rgba(242,106,33,.15);color:var(--orange-2);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(242,106,33,.35);transition:transform .15s,box-shadow .15s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,106,33,.45);}
+  .btn.white{background:#fff;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .hamburger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== SECTIONS ===== */
+  section{padding:84px 0;}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 48px;}
+  .sec-head .pill{display:inline-block;background:rgba(242,106,33,.15);color:var(--orange-2);border:1px solid rgba(242,106,33,.4);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:16px;}
+  .sec-head h2{font-size:38px;font-weight:900;line-height:1.2;margin-bottom:14px;}
+  .sec-head h2 em{font-style:normal;color:var(--orange-2);}
+  .sec-head p{color:var(--muted);font-size:16px;}
+
+  /* page hero */
+  .page-hero{position:relative;background:radial-gradient(ellipse 60% 70% at 80% 20%,rgba(242,106,33,.2),transparent 60%),var(--bg);padding:70px 0 30px;text-align:center;}
+  .page-hero .tag{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:20px;}
+  .page-hero h1{font-size:52px;font-weight:900;line-height:1.14;text-transform:uppercase;margin-bottom:14px;}
+  .page-hero h1 em{font-style:normal;color:var(--orange-2);}
+  .page-hero p{color:var(--muted);font-size:17px;max-width:720px;margin:0 auto;}
+
+  /* plan cards */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:38px;}
+  .plan{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:30px 28px;position:relative;overflow:hidden;}
+  .plan.featured{border-color:rgba(242,106,33,.7);box-shadow:0 16px 40px rgba(242,106,33,.14);}
+  .plan .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:0 0 0 12px;}
+  .plan h3{font-size:23px;font-weight:900;margin-bottom:6px;}
+  .plan .sub{color:var(--orange-2);font-size:14px;font-weight:700;margin-bottom:18px;}
+  .plan .price{font-size:42px;font-weight:900;color:#fff;line-height:1;}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:600;}
+  .plan > p{color:var(--muted);font-size:14px;margin:14px 0 18px;}
+  .plan ul{list-style:none;}
+  .plan ul li{position:relative;padding-left:26px;margin-bottom:9px;color:var(--muted);font-size:14px;}
+  .plan ul li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .plan ul li::after{content:"";position:absolute;left:4px;top:10px;width:5px;height:8px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* comparison table */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3);}
+  table.compare{width:100%;min-width:660px;border-collapse:collapse;}
+  table.compare th,table.compare td{padding:17px 20px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;}
+  table.compare th:first-child,table.compare td:first-child{text-align:left;font-weight:700;color:#fff;}
+  table.compare thead th{background:rgba(242,106,33,.13);font-size:16px;font-weight:900;}
+  table.compare thead th:first-child{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:1px;}
+  table.compare thead th:nth-child(2){color:var(--orange-2);}
+  table.compare tbody tr:nth-child(even){background:rgba(255,255,255,.025);}
+  table.compare tbody tr:last-child td{border-bottom:none;}
+  .tick,.cross{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:15px;font-weight:900;}
+  .tick{background:rgba(242,106,33,.16);color:var(--orange-2);border:1.5px solid rgba(242,106,33,.5);}
+  .cross{background:rgba(255,255,255,.05);color:#77777d;border:1.5px solid rgba(255,255,255,.12);}
+  .table-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+
+  /* service rows */
+  .services-alt{background:var(--bg-2);}
+  .svc-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;
+    background:var(--card);border:1px solid rgba(255,255,255,.13);border-radius:20px;
+    padding:34px;margin-bottom:28px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .svc-row:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.55);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+  .svc-row:last-child{margin-bottom:0;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .svc-visual{
+    border-radius:16px;aspect-ratio:16/10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 40% 30%,#515157,#3a3a3e 70%);
+    border:1px solid rgba(242,106,33,.28);
+  }
+  .svc-visual svg{width:86%;height:86%;}
+  .svc-body h3{font-size:24px;font-weight:900;margin-bottom:12px;}
+  .svc-body h3 span{color:var(--orange-2);margin-right:10px;}
+  .svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+  .svc-body ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;}
+  .svc-body ul li{position:relative;padding-left:24px;color:#e6e6e8;font-size:13.5px;}
+  .svc-body ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:rgba(242,106,33,.18);border:1.5px solid var(--orange-2);}
+  .svc-body ul li::after{content:"";position:absolute;left:3px;top:9px;width:4px;height:6px;border-right:2px solid var(--orange-2);border-bottom:2px solid var(--orange-2);transform:rotate(45deg);}
+
+  /* how it works */
+  .how{background:var(--bg);}
+  .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .step-card{text-align:center;}
+  .step-card .ico{
+    width:82px;height:82px;border-radius:50%;margin:0 auto 18px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--orange-2);font-size:34px;
+    background:rgba(242,106,33,.1);border:1.5px solid rgba(242,106,33,.4);
+  }
+  .step-card h4{font-size:15px;font-weight:800;margin-bottom:8px;color:#fff;}
+  .step-card h4 span{color:var(--orange-2);}
+  .step-card p{color:var(--muted);font-size:13.5px;line-height:1.65;}
+
+  /* faq */
+  .faq{background:var(--bg-2);}
+  .faq-list{max-width:840px;margin:0 auto;}
+  .faq-item{background:var(--bg-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;margin-bottom:14px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:19px 22px;font-weight:700;font-size:15px;color:#fff;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--orange-2);}
+  .faq-item summary .q-left{display:flex;align-items:center;gap:13px;}
+  .faq-item summary .sign{
+    width:22px;height:22px;flex-shrink:0;border-radius:50%;
+    border:1.5px solid var(--orange);color:var(--orange-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:400;line-height:1;
+  }
+  .faq-item[open] summary .sign::before{content:"−";}
+  .faq-item:not([open]) summary .sign::before{content:"+";}
+  .faq-item summary .chev{color:var(--muted);font-size:18px;transition:transform .2s;}
+  .faq-item[open] summary .chev{transform:rotate(90deg);}
+  .faq-item .answer{padding:0 22px 20px 57px;color:var(--muted);font-size:14px;line-height:1.75;}
+  .faq-item .answer p{margin-bottom:12px;}
+  .faq-item .answer p:last-child{margin-bottom:0;}
+
+  /* strip */
+  .strip{background:linear-gradient(135deg,var(--orange),var(--orange-dark));text-align:center;padding:62px 24px;}
+  .strip h2{font-size:32px;font-weight:900;text-transform:uppercase;margin-bottom:10px;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .strip p{color:rgba(255,255,255,.92);font-size:16px;margin-bottom:26px;}
+  .strip .btn.white{padding:16px 40px;font-size:17px;}
+
+  /* footer */
+  footer{background:var(--bg-3);padding:60px 0 0;}
+  .foot-grid{display:grid;grid-template-columns:1.32fr .82fr 1.05fr 1fr 1.26fr;gap:40px;padding-bottom:44px;}
+  .foot-grid h4{font-size:15px;font-weight:800;margin-bottom:16px;color:var(--orange-2);}
+  .foot-grid ul{list-style:none;}
+  .foot-grid ul li{margin-bottom:10px;}
+  .foot-grid a{color:var(--muted);font-size:14px;transition:color .2s;overflow-wrap:anywhere;}
+  .foot-grid a:hover{color:var(--orange-2);}
+  .foot-grid p{color:var(--muted);font-size:14px;margin-top:12px;max-width:300px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;color:var(--muted);font-size:13px;}
+
+  @media(max-width:1024px){
+    nav > ul{gap:17px;} nav a{font-size:14px;} .nav .btn{padding:9px 16px;font-size:13px;}
+    .page-hero h1{font-size:42px;}
+    .svc-row{gap:30px;padding:26px;}
+    .steps4{grid-template-columns:repeat(2,1fr);row-gap:34px;}
+  }
+  @media(max-width:768px){
+    nav > ul{display:none;}
+    .hamburger{display:block;}
+    nav .has-drop::after{display:none;}
+    nav .dropdown{position:static;min-width:0;opacity:1;visibility:visible;transform:none;background:transparent;border:none;box-shadow:none;padding:4px 0 6px 14px;margin:0;}
+    nav .dropdown a{padding:7px 0;font-size:13px;}
+    nav .caret{margin-top:-4px;}
+    .page-hero h1{font-size:32px;}
+    .plans,.svc-row{grid-template-columns:1fr;}
+    .svc-row.reverse .svc-visual{order:0;}
+    .svc-body ul{grid-template-columns:1fr;}
+    .steps4{grid-template-columns:1fr;}
+    .faq-item .answer{padding-left:22px;}
+    .faq-item summary{padding:16px;font-size:14px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px 18px;}
+    .sec-head h2{font-size:28px;}
+  }
+
+
+  /* ===== ARTICLE LISTING ===== */
+  .art-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .art-card{display:flex;flex-direction:column;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px;transition:transform .2s,border-color .2s,box-shadow .2s;}
+  .art-card:hover{transform:translateY(-4px);border-color:rgba(242,106,33,.6);box-shadow:0 18px 44px rgba(0,0,0,.32);}
+  .art-card .num{font-size:12px;font-weight:800;color:var(--orange-2);letter-spacing:1.5px;margin-bottom:10px;}
+  .art-card h3{font-size:18px;font-weight:800;line-height:1.35;margin-bottom:10px;color:#fff;}
+  .art-card p{color:var(--muted);font-size:14px;line-height:1.65;margin-bottom:16px;flex:1;}
+  .art-card .meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.08);padding-top:14px;font-size:13px;color:var(--muted);}
+  .art-card .meta .go{color:var(--orange-2);font-weight:800;}
+  .pager{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:34px;flex-wrap:wrap;}
+  .pager button{min-width:42px;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:var(--card);color:#fff;font-weight:700;font-size:14px;cursor:pointer;transition:background .2s,border-color .2s;}
+  .pager button:hover:not(:disabled){border-color:var(--orange);}
+  .pager button.cur{background:var(--orange);border-color:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(242,106,33,.35);}
+  .pager button:disabled{opacity:.35;cursor:not-allowed;}
+  .page-info{text-align:center;color:var(--muted);font-size:13px;margin-top:14px;}
+  .crumb{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:20px;}
+  .crumb a:hover{color:var(--orange-2);}
+  .crumb span{color:rgba(255,255,255,.35);}
+  @media(max-width:768px){.art-grid{grid-template-columns:1fr;}}
+
+  /* ===== ARTICLE BODY ===== */
+  .article{max-width:820px;margin:0 auto;}
+  .article h2{font-size:26px;font-weight:900;margin:40px 0 14px;color:#fff;line-height:1.3;}
+  .article h3{font-size:19px;font-weight:800;margin:26px 0 10px;color:var(--orange-2);line-height:1.35;}
+  /* article FAQ accordion — reuses .faq-item / .faq-list from the shared stylesheet */
+  .article .faq-list{margin:26px 0 10px;}
+  .article .faq-item .answer p{font-size:15px;line-height:1.8;}
+  .article h4.blabel{font-size:16px;font-weight:800;margin:22px 0 8px;color:#fff;}
+  .article p{color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:16px;}
+  .article strong{color:#fff;}
+  .article ul{margin:0 0 18px 22px;}
+  .article li{color:var(--muted);font-size:15px;line-height:1.75;margin-bottom:8px;}
+  .article a{color:var(--orange-2);text-decoration:underline;text-underline-offset:3px;}
+  .article a:hover{color:#fff;}
+  .article code{background:rgba(242,106,33,.15);color:var(--orange-2);padding:2px 6px;border-radius:4px;font-size:14px;}
+  .tbl-wrap{overflow-x:auto;margin:20px 0 28px;}
+  .article table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px;}
+  .article th{background:rgba(242,106,33,.15);color:#fff;text-align:left;padding:12px 14px;border:1px solid rgba(255,255,255,.12);font-weight:700;}
+  .article td{color:var(--muted);padding:11px 14px;border:1px solid rgba(255,255,255,.08);vertical-align:top;}
+  .article-hero h1{font-size:40px;text-transform:none;}
+  .art-back{display:inline-flex;align-items:center;gap:8px;color:var(--orange-2);font-size:14px;font-weight:700;margin-top:34px;}
+  .article-cta{border-top:1px solid rgba(255,255,255,.13);margin-top:42px;padding-top:6px;}
+  .article-cta h2{margin-top:28px;}
+  @media(max-width:768px){.article-hero h1{font-size:30px;} .article h2{font-size:22px;}}
+</style>
+</head>
+<body>
+<!-- ================= NAV ================= -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="../../../index.html"><img src="../../../logo.png" alt="Fulfill Lab logo"></a>
+    <nav>
+      <ul>
+        <li><a href="../../../index.html#top">Home</a></li>
+        <li class="has-drop">
+          <a href="../../../service.html">Service <span class="caret"></span></a>
+          <ul class="dropdown">
+            <li><a href="../../../service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+            <li><a href="../../../service.html#dropshipping">Dropshipping</a></li>
+            <li><a href="../../../service.html#quality-inspection">Quality Inspection</a></li>
+            <li><a href="../../../service.html#warehousing-labor">Warehousing and Labor</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="../../../index.html#full-services">Solutions <span class="caret"></span></a>
+          <ul class="dropdown"><li><a href="../../../private-label.html">Private Label</a></li><li><a href="../../../product-development.html">Product Development</a></li><li><a href="../../../shipping-solution.html">Shipping Solution</a></li><li><a href="../../../ecommerce-service.html">Ecommerce Service</a></li><li><a href="../../../quality-control.html">Quality Control</a></li></ul>
+        </li>
+        <li><a href="../../../products.html">Products</a></li>
+        <li><a href="../../../index.html#benefits">About</a></li>
+        <li><a href="../../../resources.html" class="active">Resources</a></li>
+        <li><a href="../../../index.html#quote" class="btn">Get A Free Quote</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger">☰</button>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="page-hero article-hero">
+  <div class="container">
+    <nav class="crumb"><a href="../../../index.html">Home</a> <span>/</span> <a href="../../../resources.html">Resources</a> <span>/</span> Import Basics <span>/</span> <a href="./">Incoterms &amp; Trade Terms</a> <span>/</span> Incoterms and Payment Terms: T/T, L/C and Risk</nav>
+    <span class="tag"><svg class="licon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><path d="M8 11l2 2 4-4"/></svg>Incoterms &amp; Trade Terms</span>
+    <h1>Incoterms and Payment Terms: T/T, L/C and Risk</h1>
+    <p>Incoterms split cargo risk; payment terms split money risk. Learn T/T, L/C and D/P traps and which documents banks actually check.</p>
+  </div>
+</section>
+
+<!-- ================= ARTICLE ================= -->
+<section style="padding-top:40px;">
+  <div class="container">
+    <article class="article">
+<p>Incoterms split the cargo risk. Payment terms split the money risk. Incoterms 2020 says nothing about how, when or where you pay. China buyers still mash the two together. They see "CIF Hamburg" and assume the payment is covered. It is not. Two lines on the contract, two different jobs.</p>
+<h2>Two Separate Decisions, One Contract</h2>
+<p>You make one choice when you pick an Incoterms rule. You make a different choice when you pick the payment terms. Keep them apart on the page. Incoterms 2020 sets out costs, tasks and the point where risk moves. Payment terms are not part of that job. An Incoterms rule like FOB Ningbo tells you who loads the vessel. It says nothing about who wires the money first.</p>
+<p>Picture a German importer who reads CIF as "pay on delivery." The seller asks for 100% in advance. The buyer has no answer ready, because the quote never separated the two lines. The argument starts before anyone agrees on payment terms.</p>
+<h3>Incoterms allocates cargo risk — not money</h3>
+<p>Under CIF Hamburg, the seller pays freight and insurance to Hamburg. Risk still jumps to the buyer at on board in Ningbo. That is the cargo risk. Incoterms never promises the goods will arrive.</p>
+<p>Now ask a separate question. If the goods sink after loading, who has already paid? That is the money risk. The two answers can point at different companies. A buyer can hold the loss and still owe the full invoice.</p>
+<h3>Write the payment line as its own clause</h3>
+<p>Write both lines on the proforma invoice. Put the Incoterms rule on one line. Put the payment terms on the next. Spell out sight or usance, confirmed or not, "subject to UCP 600," the transport document, and who pays bank charges. A bare "L/C" in the payment terms says none of that.</p>
+<p>A Shenzhen supplier once quoted "CIF Hamburg, L/C" on a short email. The buyer assumed sight L/C. The supplier wrote 90-day usance into the contract. Two missing words decided who financed the voyage for three months. Incoterms did not settle that argument. The contract did.</p>
+<h2>The Payment Risk Spectrum</h2>
+<p>Every set of payment terms sits on a ladder. One end favours the seller. The other favours the buyer. These payment terms move the cash risk to a different shoulder at every step.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Method</th><th>Who moves first</th><th>Seller risk</th><th>Buyer risk</th><th>Typical use</th></tr></thead><tbody><tr><td>T/T in advance</td><td>Buyer pays before shipment</td><td>Lowest</td><td>Highest</td><td>First orders, samples, tooling</td></tr><tr><td>L/C</td><td>Bank pays against complying documents</td><td>Low</td><td>Medium</td><td>Larger orders, new markets</td></tr><tr><td>D/P</td><td>Buyer pays to release the documents</td><td>Medium</td><td>Medium-low</td><td>Repeat sea freight buyers</td></tr><tr><td>D/A</td><td>Buyer accepts a bill, pays later</td><td>High</td><td>Low</td><td>Trusted partners</td></tr><tr><td>O/A</td><td>Seller ships, bills later</td><td>Highest</td><td>Lowest</td><td>Long-term accounts</td></tr></tbody></table></div>
+<h3>Reading the ladder from the buyer's side</h3>
+<p>The payment terms in that table follow the seller's risk. Read it from the buyer's side and flip the order. No Incoterms rule changes the ladder.</p>
+<p>Under advance T/T, you pay 100% up front. The seller holds every card. Picture a first order of custom packaging. The supplier takes the money, then moves the delivery date twice. You have no leverage left. The goods do not exist yet, and neither does your refund.</p>
+<p>The payment terms behind an L/C put a bank between you and the seller. The bank pays when the documents match. It never looks at the cargo. A Shenzhen seller shipped exactly the agreed goods. The bill of lading said "Shanghai." The L/C said "Shanghai Port." The bank refused the documents. The goods waited at the port while both sides argued about two letters.</p>
+<p>The payment terms under O/A are the reverse. The seller ships and waits. It works after years of clean payments. It is a poor idea on a first order. D/A sits close to it. The buyer accepts a bill and pays later. The bank has promised nothing about the money.</p>
+<h2>The Four High-Risk Combinations</h2>
+<p>Your Incoterms choice decides which documents exist. Payment terms decide who gets paid to release them. Pick the wrong pair and the paperwork breaks. Four combinations cause most of the damage.</p>
+<h3>L/C + EXW — the seller cannot obtain a transport document</h3>
+<p>Under EXW, the goods sit at the seller's premises. The seller does not book the truck. The seller does not book the vessel. So the seller holds no bill of lading and no air waybill. Most L/Cs demand one of them. The seller cannot comply. The bank will not pay.</p>
+<p>EXW is an Incoterms rule that ends at the seller's door. A buyer in Hamburg opened an L/C against an EXW Shenzhen quote. The supplier wrote back that he had never received a transport document in his life. The buyer had to amend the credit to accept a warehouse receipt. That is unusual in practice. A term that looked cheap cost a bank amendment and two weeks.</p>
+<h3>L/C + CIF or CIP — the insurance clause nobody checks</h3>
+<p>CIF and CIP are the only Incoterms that oblige the seller to insure. The 2020 Incoterms set the CIF minimum at ICC(C) and the CIP minimum at ICC(A). Both need at least 110% of the invoice value. Banks check that an insurance document exists. They do not check whether it covers your actual loss.</p>
+<p>A buyer ordered USD 80,000 of watches CIF Hamburg. The certificate said ICC(C). Water damaged the cartons in the hold. ICC(C) does not pay for wet damage. The buyer held a valid L/C document set and an uninsured loss. Ask for the clause in writing before shipment. Better still, write ICC(A) into the L/C and the payment terms.</p>
+<h3>D/P + telex release or air waybill — bank control disappears</h3>
+<p>D/P works because the bank holds the original ocean bill of lading. The buyer pays, then gets the document. URC 522 governs that exchange. Change one thing and the whole protection goes. Ask for a telex release. Ship by air on an air waybill under different payment terms. In both cases the bank holds nothing that controls the goods. Incoterms never promised to guard the payment.</p>
+<p>A Shenzhen seller agreed to D/P, then offered telex release "to save courier time." The buyer took the goods at Hamburg and paid late. The seller had no document to withhold. An air waybill is not a document of title at all. D/P needs an original ocean B/L or it is not D/P in any useful sense.</p>
+<h3>O/A + EXW — risk passes before you can prove receipt</h3>
+<p>O/A means the seller ships first and bills later. EXW means risk moves at the seller's premises. Put them together and you carry the cargo risk for a journey you cannot document. The seller hands goods to your forwarder. You have no bill of lading in your own name. If the goods vanish, you still owe the invoice 60 days later. Incoterms moved the risk; O/A moved the cash.</p>
+<p>A buyer tried O/A with a new Shenzhen supplier on EXW terms. The forwarder collected the cartons and went quiet. There was no B/L to trace, no clean receipt, and no bank in the chain. The buyer paid anyway to keep the relationship. That is what an undocumented handover costs.</p>
+<h2>FCA and the On-Board Bill of Lading Fix</h2>
+<p>FCA suits container freight under Incoterms 2020. Risk moves when the seller hands goods to the first carrier. That is cleaner than FOB for containers. But L/C practice wanted an on-board bill of lading. Under Incoterms 2010, FCA and L/C did not sit well together. The seller delivered to a terminal, not to a vessel. No on-board B/L followed, and the payment terms stalled.</p>
+<h3>The provision you must write into the contract</h3>
+<p>Incoterms 2020 added a fix. The parties can agree that the buyer instructs its carrier to issue an on-board bill of lading to the seller after loading. Risk still passes at the terminal under FCA. The document now satisfies the bank. This is not automatic. Write it into the sales contract, then mirror it in the L/C.</p>
+<p>A buyer moved a container order from FOB to FCA Ningbo. The L/C still called for an on-board B/L. The buyer added the 2020 provision to the contract and instructed the carrier. The seller presented a clean on-board B/L. The bank paid. No renegotiation, no amendment fee.</p>
+<h2>What Banks Actually Check: UCP 600 Document Chains</h2>
+<p>Under Incoterms and L/C payment terms, a bank reads paper. It does not visit the warehouse. Under UCP 600, an L/C is a promise to pay against complying documents. Payment terms live in the sales contract. The bank works from the credit alone. That gap explains most refused presentations.</p>
+<h3>Article 28 — seven tests for an insurance document</h3>
+<p>Under UCP 600 Article 28, the insurance document must pass seven checks:</p>
+<ul><li>Issued and signed by an insurer, underwriter or their agent.</li><li>All originals presented if the document shows multiple originals.</li><li>No cover note. A broker's provisional note is not enough.</li><li>Dated no later than shipment, or showing cover from shipment.</li><li>In the same currency as the L/C.</li><li>At least 110% of the CIF or CIP value unless the credit says otherwise.</li><li>Covering the voyage from the take-over point to the final destination.</li></ul>
+<p>Incoterms sets 110% for CIF and CIP; Article 28 sets the bank test. A seller sent a cover note instead of a certificate. The bank refused it in one line. The shipment had already left Ningbo. The buyer had to obtain a proper certificate and re-present inside the 21-day window.</p>
+<p>Here is the trap most buyers miss. Article 28(h) says that when a credit asks for "all risks," any all-risks clause or endorsement is acceptable. Even one that excludes named perils. The bank sees a compliant document. You may still hold a gap in cover. Payment terms and cargo cover are separate checks. Read the clause yourself. Do not outsource that job to the bank.</p>
+<h3>Article 14 — 21 days, five banking days, no conflicts</h3>
+<p>Article 14(c) gives 21 calendar days after shipment to present original transport documents, unless the credit says something else. Article 14(b) gives each bank up to five banking days to examine them. Article 14(d) says data need not be identical. It must not conflict. Incoterms fixes the delivery point; Article 14 fixes the paperwork clock.</p>
+<p>An invoice said "Shanghai." The packing list said "Shanghai Port." The bank treated that as a conflict. Payment stopped until the buyer waived the discrepancy. A waiver is a business decision, not a rule. The seller had to ask for it.</p>
+<h2>T/T in Practice: The 30/70 Structure</h2>
+<p>T/T needs no bank promise. Money moves by wire under these payment terms. Buyers like it because it is fast. Sellers like it because it is final. These payment terms put the cash risk on whoever pays first. That is usually you.</p>
+<h3>Why the balance should be paid against the B/L copy</h3>
+<p>The common split in payment terms is 30% deposit and 70% against a copy of the bill of lading. The deposit books the material. The balance follows proof of shipment. Incoterms decides when risk moves; the B/L copy decides when you pay. Pay the balance when you see the copy, not when the container lands.</p>
+<p>A buyer waited until arrival to pay the 70%. The goods sat at Hamburg while he inspected them. The supplier stopped answering calls. The demurrage clock kept running. The buyer paid in the end, plus the storage. He had traded a document check for a hostage situation.</p>
+<h3>Negotiating advance payment with a Chinese supplier</h3>
+<p>Ask for a small first order and simple payment terms. Offer a 30% deposit with the balance against the B/L copy. Show that you understand the supplier's worry. He wants proof you will pay. The B/L copy gives him that proof without handing you the original. If his payment terms demand 100% advance, trade something back. A later order, a longer contract, or a faster deposit transfer.</p>
+<p>A German buyer offered 30/70 to a Shenzhen supplier who wanted 100%. The buyer added a second order on the same schedule. The supplier accepted 30/70 for both. Nothing about Incoterms changed. The payment terms did the work.</p>
+<h2>Soft Clauses and Country Risk</h2>
+<h3>Clauses that hand control back to the seller</h3>
+<p>A soft clause makes the supplier's payment depend on a future action. "Credit effective only after buyer's sample approval." "Shipment only after nomination of forwarder by buyer." Both look harmless. Both let the L/C stall at the issuing bank's desk. Badly drafted payment terms can undo the bank promise. Incoterms will not rescue a bad credit.</p>
+<p>A buyer accepted a clause requiring his own signed sample approval before the credit became effective. The approval letter sat in an inbox for three weeks. The supplier could not ship. The L/C gave less protection than a plain T/T would have.</p>
+<p>Bank credit is not country credit. Check the issuing bank's country. Ask about local political and economic conditions. Confirm the credit with a bank in your own country when the risk looks high. Under Incoterms and L/C payment terms, costs vary by bank and by the clauses. Ask for a quote. Do not use a percentage from a blog.</p>
+<h2>China Import Checklist: Matching Term, Payment and Documents</h2>
+<h3>Seven checks before you wire money</h3>
+<p>Run this list of Incoterms and payment terms before the deposit leaves your account.</p>
+<p>1. Write the Incoterms rule and the named place on one line. 2. Write the payment terms on the next line. Sight or usance, confirmed or not, "subject to UCP 600." 3. Match the proforma invoice to the draft L/C word for word. Names, quantities, amounts, shipment window and Incoterms rule must agree. 4. If the term is CIF or CIP, demand the insurance clause and the 110% figure. Ask for ICC(A) in writing. 5. If the L/C needs an insurance document, confirm the seller can produce one. EXW and FOB sellers usually cannot. 6. For D/P, insist on an original ocean bill of lading. Refuse telex release and air waybill. 7. Check the named place down to the address. Incoterms does not fix the trucking bill.</p>
+<p>A buyer ran this list on a Shenzhen order and found two problems. The PI said "CIP Hamburg." The draft L/C said "CIF Hamburg." The insurance clause said ICC(C). One email fixed both before the supplier bought material. After shipment, the same mistakes become a discrepancy.</p>
+<h2>FAQ</h2>
+<div class="faq-list">
+<details class="faq-item" open><summary><span class="q-left"><span class="sign"></span>1. Do Incoterms 2020 cover payment terms?</span><span class="chev">›</span></summary><div class="answer"><p>No. Incoterms 2020 sets costs, tasks and risk transfer. It does not set the payment time, place, method or currency. Write payment terms as a separate clause.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>2. Which payment term is safest for an importer?</span><span class="chev">›</span></summary><div class="answer"><p>Advance T/T gives the seller the most protection and you the least. An L/C at sight balances the two. The right payment terms depend on the order size and how long you have traded.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>3. Can I use an L/C with EXW?</span><span class="chev">›</span></summary><div class="answer"><p>Usually not. Under EXW the seller has no transport document to present, and the payment terms will not fix that. The L/C would need to accept a warehouse receipt instead. That is rare in practice.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>4. Why does an L/C need an insurance certificate under CIF?</span><span class="chev">›</span></summary><div class="answer"><p>CIF obliges the seller to insure. Under UCP 600 Article 28, the bank wants evidence of cover dated no later than shipment, in the credit's currency, for at least 110% of the CIF value.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>5. What is the FCA on-board bill of lading provision?</span><span class="chev">›</span></summary><div class="answer"><p>An Incoterms 2020 option. The buyer instructs its carrier to issue an on-board B/L to the seller after loading. You must agree it in the contract. It is not automatic.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>6. Is a cover note acceptable under UCP 600?</span><span class="chev">›</span></summary><div class="answer"><p>No. Article 28 requires a document issued and signed by an insurer, underwriter or their agent. A broker's cover note fails that test.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>7. Should I pay the T/T balance after the goods arrive?</span><span class="chev">›</span></summary><div class="answer"><p>No. Pay against a copy of the bill of lading. Once the goods land, you have less leverage and the storage clock is running.</p></div></details>
+<details class="faq-item"><summary><span class="q-left"><span class="sign"></span>8. Why is D/P risky with air freight or telex release?</span><span class="chev">›</span></summary><div class="answer"><p>D/P relies on the bank holding an original ocean B/L. An air waybill is not a document of title. A telex release gives the buyer the goods without the paper. In both cases the bank loses control.</p></div></details>
+</div>
+<h2>Related Resources</h2>
+<ul><li><a href="./commercial-invoice-vs-proforma-invoice.html">which invoice to use</a> — invoice and payment documents</li><li><a href="./bill-of-lading.html">the bill of lading guide</a> — title and documents</li><li><a href="./incoterms-2020.html">all 11 Incoterms 2020 rules</a> — the complete rule set</li><li><a href="./cargo-insurance-under-incoterms.html">the CIF and CIP insurance duty</a> — cover and claims</li><li><a href="./fca-vs-fob.html">FCA vs FOB</a> — head-to-head comparison</li><li><a href="./how-to-pick-the-right-incoterm.html">choosing an Incoterm</a> — a practical selection process</li></ul>
+      <div class="article-cta">
+<h2>Work With a China Sourcing Partner</h2>
+<p>Getting how Incoterms interact with payment right protects your margins. But paperwork is only one part of a China order — the harder part is finding a factory you can trust, agreeing a fair price and making sure the goods match your spec before they leave China.</p>
+<p>Fulfill Lab is a sourcing agent based in Shenzhen, China. We find and vet suppliers, collect and compare quotations, arrange samples, follow production and inspect every order before it leaves the factory. Work with us under the <a href="../../../service.html">Full Sourcing Plan</a> (no service fee, with our quality guarantee), or the <a href="../../../service.html">Supplier Management Plan</a> (5%) if you already have suppliers of your own.</p>
+<p><a href="../../../index.html#quote">Get a free sourcing quote →</a></p>
+      </div>
+      <a class="art-back" href="./">← Back to all Incoterms &amp; Trade Terms guides</a>
+    </article>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <h2>Need a Sourcing Partner in China?</h2>
+  <p>Tell us what you're looking for — get a free sourcing quote within 24 hours.</p>
+  <a class="btn white" href="../../../index.html#quote">Get A Free Quote Now</a>
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="../../../index.html"><img src="../../../logo.png" alt="Fulfill Lab logo"></a>
+      <p>Your one-stop China product sourcing agent. We source, inspect and ship any product for your business — you sell, we handle the rest.</p>
+    </div>
+    <div>
+      <h4>Main Menu</h4>
+      <ul>
+        <li><a href="../../../index.html">Home</a></li>
+        <li><a href="../../../products.html">Products</a></li>
+        <li><a href="../../../resources.html">Sourcing Tutorial</a></li>
+        <li><a href="../../../resources.html#topics">Blogs</a></li>
+        <li><a href="../../../service.html#pricing">Pricing Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service</h4>
+      <ul>
+        <li><a href="../../../service.html#sourcing-procurement">Sourcing and Procurement</a></li>
+        <li><a href="../../../service.html#dropshipping">Dropshipping</a></li>
+        <li><a href="../../../service.html#quality-inspection">Quality Inspection</a></li>
+        <li><a href="../../../service.html#warehousing-labor">Warehousing and Labor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="../../../private-label.html">Private Label</a></li>
+        <li><a href="../../../product-development.html">Product Development</a></li>
+        <li><a href="../../../shipping-solution.html">Shipping Solution</a></li>
+        <li><a href="../../../ecommerce-service.html">Ecommerce Service</a></li>
+        <li><a href="../../../quality-control.html">Quality Control</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:patrick@fulfill-lab.cn">📧 patrick@fulfill-lab.cn</a></li>
+        <li><a href="mailto:business@fulfill-lab.cn">📧 business@fulfill-lab.cn</a></li>
+        <li><a href="https://wa.me/8614704978931">💬 WhatsApp: +86 147 0497 8931</a></li>
+        <li><a href="#">📍 Shenzhen, China</a></li>
+        <li><a href="#">🕘 Mon–Sat, 9:00–19:00 (GMT+8)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Fulfill Lab. All rights reserved. Your reliable China sourcing partner.</div>
+</footer>
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click',function(){
+    var ul=document.querySelector('nav ul');
+    if(ul.style.display==='flex'){ul.style.display='none';}
+    else{ul.style.display='flex';ul.style.flexDirection='column';ul.style.position='absolute';ul.style.top='72px';ul.style.right='24px';ul.style.background='#2e2e31';ul.style.padding='20px';ul.style.borderRadius='12px';ul.style.boxShadow='0 10px 30px rgba(0,0,0,.5)';}
+  });
+</script>
+</body>
+</html>
